@@ -1,0 +1,88 @@
+domanda: 1. They check the fire alarms every week.  
+risposta: The fire alarms are checked every week. After that, safety is ensured in the building. Workers test them carefully to avoid problems.  
+traduzione della risposta in italiano: Gli allarmi antincendio vengono controllati ogni settimana. Dopo di ciò, la sicurezza è garantita nell'edificio. I lavoratori li testano con cura per evitare problemi.
+
+domanda: 2. Someone repaired the roof last month.  
+risposta: The roof was repaired last month. Workers fixed the leaks quickly during dry weather. Now the house is protected from rain again.  
+traduzione della risposta in italiano: Il tetto è stato riparato il mese scorso. I lavoratori hanno sistemato le perdite velocemente con tempo asciutto. Ora la casa è protetta dalla pioggia di nuovo.
+
+domanda: 3. They will deliver the new furniture tomorrow.  
+risposta: The new furniture will be delivered tomorrow. A truck will arrive in the morning with sofas and tables. We need to clear space today.  
+traduzione della risposta in italiano: I nuovi mobili saranno consegnati domani. Un camion arriverà al mattino con divani e tavoli. Dobbiamo liberare spazio oggi.
+
+domanda: 4. The manager is reviewing the documents now.  
+risposta: The documents are being reviewed by the manager now. Important papers about the project are on the desk. Decisions will come soon.  
+traduzione della risposta in italiano: I documenti stanno essendo rivisti dal manager ora. Carte importanti sul progetto sono sulla scrivania. Le decisioni arriveranno presto.
+
+domanda: 5. You must follow the safety rules.  
+risposta: The safety rules must be followed. Everyone wears helmets and glasses in the factory. This prevents accidents every day.  
+traduzione della risposta in italiano: Le regole di sicurezza devono essere seguite. Tutti indossano caschi e occhiali in fabbrica. Questo previene incidenti ogni giorno.
+
+domanda: 6. They are installing new software today.  
+risposta: New software is being installed today. Technicians update computers in the office. Work will stop for one hour.  
+traduzione della risposta in italiano: Nuovo software sta essendo installato oggi. Tecnici aggiornano computer in ufficio. Il lavoro si fermerà per un'ora.
+
+domanda: 7. Someone lost his keys yesterday.  
+risposta: His keys were lost yesterday. They fell from the pocket near the park bench. Now he uses a spare set.  
+traduzione della risposta in italiano: Le sue chiavi sono state perse ieri. Sono cadute dalla tasca vicino alla panchina del parco. Ora usa un set di riserva.
+
+domanda: 8. They will confirm the booking later.  
+risposta: The booking will be confirmed later. An email with details will arrive this afternoon. Then we can plan the trip.  
+traduzione della risposta in italiano: La prenotazione sarà confermata più tardi. Un'email con dettagli arriverà questo pomeriggio. Poi possiamo pianificare il viaggio.
+
+domanda: 9. You can open the window if you want.  
+risposta: The window can be opened if you want. Fresh air will enter the room quickly. It helps on hot days.  
+traduzione della risposta in italiano: La finestra può essere aperta se vuoi. Aria fresca entrerà nella stanza velocemente. Aiuta nei giorni caldi.
+
+domanda: 10. They don’t clean the windows on rainy days.  
+risposta: The windows are not cleaned on rainy days. Water would make dirty marks outside. Workers wait for sunny weather.  
+traduzione della risposta in italiano: Le finestre non vengono pulite nei giorni di pioggia. L'acqua farebbe segni sporchi fuori. I lavoratori aspettano tempo soleggiato.
+
+domanda: 11. The team isn’t preparing the presentation yet.  
+risposta: The presentation isn’t being prepared by the team yet. Slides and data need more time. The meeting is next week.  
+traduzione della risposta in italiano: La presentazione non sta essendo preparata dalla squadra ancora. Diapositive e dati necessitano più tempo. La riunione è la prossima settimana.
+
+domanda: 12. They should send the invitation soon.  
+risposta: The invitation should be sent soon. Guests need to know the date and place. Email is the fastest way.  
+traduzione della risposta in italiano: L'invito dovrebbe essere inviato presto. Gli ospiti devono sapere data e luogo. L'email è il modo più veloce.
+
+domanda: 13. Someone watered the plants this morning.  
+risposta: The plants were watered this morning. Green leaves look fresh in the office. It happens every day at eight.  
+traduzione della risposta in italiano: Le piante sono state annaffiate questa mattina. Foglie verdi sembrano fresche in ufficio. Succede ogni giorno alle otto.
+
+domanda: 14. They aren’t going to fix the elevator this week.  
+risposta: The elevator isn’t going to be fixed this week. Technicians are busy with other buildings. We use stairs for now.  
+traduzione della risposta in italiano: L'ascensore non sarà riparato questa settimana. Tecnici sono occupati con altri edifici. Usiamo le scale per ora.
+
+domanda: 15. You must not touch the wires.  
+risposta: The wires must not be touched. Electric shock is dangerous in the lab. Signs warn everyone clearly.  
+traduzione della risposta in italiano: I fili non devono essere toccati. La scossa elettrica è pericolosa in laboratorio. Cartelli avvertono tutti chiaramente.
+
+domanda: 16. They closed the store early last night.  
+risposta: The store was closed early last night. Staff finished inventory before nine. Customers left with full bags.  
+traduzione della risposta in italiano: Il negozio è stato chiuso presto ieri notte. Il personale ha finito l'inventario prima delle nove. I clienti sono usciti con borse piene.
+
+domanda: 17. Someone will check the machines this evening.  
+risposta: The machines will be checked this evening. Engineers test speed and noise after work. Maintenance keeps them running well.  
+traduzione della risposta in italiano: Le macchine saranno controllate questa sera. Ingegneri testano velocità e rumore dopo il lavoro. La manutenzione le tiene in funzione bene.
+
+domanda: 18. They aren’t delivering the parcels today.  
+risposta: The parcels aren’t being delivered today. Bad weather stops the trucks on the road. Tomorrow service starts again.  
+traduzione della risposta in italiano: I pacchi non stanno essendo consegnati oggi. Il maltempo ferma i camion sulla strada. Domani il servizio riprende.
+
+domanda: 19. You can’t use this entrance.  
+risposta: This entrance can’t be used. Repairs block the door with tools and signs. Go to the side gate instead.  
+traduzione della risposta in italiano: Questo ingresso non può essere usato. Riparazioni bloccano la porta con attrezzi e cartelli. Vai al cancello laterale invece.
+
+domanda: 20. They produce these parts in Germany.  
+risposta: These parts are produced in Germany. Factories use modern machines for quality. Cars around the world use them daily.  
+traduzione della risposta in italiano: Questi pezzi sono prodotti in Germania. Fabbriche usano macchine moderne per la qualità. Auto in tutto il mondo li usano quotidianamente.
+
+
+
+
+
+
+
+
+

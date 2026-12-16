@@ -1,0 +1,88 @@
+rispondi alle domande : What did you do yesterday evening?
+formato output:
+domanda: Yesterday evening i did some shopping.....
+rispopsta: massimo 50 parole in modo semplice, livello B1, ma non brevi
+metti prima la domanda, poi la risposta in inglese 
+e infine la traduzione della risposta in italiano
+
+ho portato il mio cane fuori per una passeggiata --> I took(take) my dog out for a walk
+
+ristoranti vegani
+
+i prefer to rest on sofa  
+
+class survey  sondaggio di classe
+
+improve  migliorare
+
+rotto una gamba -->   broke my leg
+
+i was going to  -->  avevo intenzione di
+
+amazed, amazing -->  stupito, incredibile
+
+available -->   disponibili  
+
+sono sempre disponibile quando mi chiami --> I'm always available when you call me
+
+ieri sera ho ripetuto inglese fino  tardi -->  last night I repeated English late
+
+non sono molto capace a parlare in modo attivo --> I'm not very capable of speaking actively
+
+ho bisogno di ripetere più volte -->  I need to repeat several times
+
+employed -->  impiegato
+
+moved to -->  spostato in
+
+it might never happen --> potrebbe non succedere
+
+difficoltà sulla pronuncia --> I have difficulty with pronunciation
+
+sick --> malato
+
+foglie --> leaves 
+
+dubbio --> doubt
+
+scusi per il ritardo -->  sorry for the delay
+
+smorfia viene a trovarmi -->  comes to visit me   
+ permettere  -->  allow
+
+ho portato il cane fuori per i suoi bisogni -->  I took(take) the dog out for his needs
+
+so how have you been? -->  allora come sei stato?   
+
+buzzer --> cicalino      
+
+I should probably have remembered that on --> Probabilmente avrei dovuto ricordarmelo
+
+fare ridere suo fraello --> make his brother laugh
+
+facciata di un palazzo  -->  facade of a building
+
+several -->  diverso
+
+bella citta dove mi piacerebbe vivere --> beautiful city where I would like to live
+
+I’ve never done volunteer work, but I’d like to try it someday
+
+commitment --> impegno
+
+To lecture -->  di dare lezioni
+
+He lectured me -->  Mi ha fatto la predica
+
+
+
+
+
+
+
+
+
+
+
+
+

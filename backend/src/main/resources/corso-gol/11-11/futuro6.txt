@@ -1,0 +1,95 @@
+1.domanda: Do you think people will work fewer hours in the future?  
+risposta: I think people will work fewer hours in the future because technology and AI will do more repetitive tasks, giving people more free time.  
+traduzione: Penso che in futuro le persone lavoreranno meno ore perché la tecnologia e l’intelligenza artificiale faranno più lavori ripetitivi, lasciando più tempo libero.  
+
+2.domanda: Will you help your friend if they move house?  
+risposta: Yes, I will help my friend if they move house. I can carry boxes, clean, and maybe drive them to the new place.  
+traduzione: Sì, aiuterò il mio amico se si trasferisce. Posso portare scatole, pulire e magari accompagnarlo nel nuovo posto.  
+
+3.domanda: What will you do if it rains tomorrow?  
+risposta: If it rains tomorrow, I will stay at home, read a book, and study English while drinking a hot tea.  
+traduzione: Se domani pioverà, resterò a casa, leggerò un libro e studierò inglese mentre bevo un tè caldo.  
+
+4.domanda: Do you think AI will change your job in the next 10 years?  
+risposta: Yes, I think AI will change many jobs, including mine. It will make tasks faster, but people will still need to guide and check the results.  
+traduzione: Sì, penso che l’intelligenza artificiale cambierà molti lavori, incluso il mio. Renderà i compiti più veloci, ma le persone dovranno comunque guidare e controllare i risultati.  
+
+5.domanda: Will you watch TV or read a book tonight?  
+risposta: Tonight I will probably read a book because I want to relax without screens before going to bed.  
+traduzione: Stasera probabilmente leggerò un libro perché voglio rilassarmi senza schermi prima di dormire.  
+
+6.domanda: How do you think your city will look in 20 years?  
+risposta: I think my city will be greener, with more electric cars and fewer old buildings. Technology will also make life easier.  
+traduzione: Penso che la mia città sarà più verde, con più auto elettriche e meno edifici vecchi. Anche la tecnologia renderà la vita più facile.  
+
+7.domanda: Will you visit your family next weekend?  
+risposta: Yes, I will visit my family next weekend because we’re celebrating my father’s birthday.  
+traduzione: Sì, andrò a trovare la mia famiglia il prossimo fine settimana perché festeggiamo il compleanno di mio padre.  
+
+8.domanda: Do you think the world will be a better place in the future?  
+risposta: I hope the world will be a better place, with more respect for nature and smarter use of technology.  
+traduzione: Spero che il mondo sarà un posto migliore, con più rispetto per la natura e un uso più intelligente della tecnologia.  
+
+9.domanda: What are you going to do this weekend?  
+risposta: This weekend I’m going to visit a museum and then meet some friends for lunch.  
+traduzione: Questo fine settimana andrò a visitare un museo e poi incontrerò alcuni amici per pranzo.  
+
+10.domanda: Who are you going to meet after class?  
+risposta: After class I’m going to meet my cousin for a coffee near the station.  
+traduzione: Dopo lezione incontrerò mio cugino per un caffè vicino alla stazione.  
+
+11.domanda: What are you going to cook for dinner tonight?  
+risposta: Tonight I’m going to cook rice with vegetables and a chicken breast, something simple and healthy.  
+traduzione:  stasera cucinerò riso con verdure e una petto di pollo, qualcosa di semplice e salutare.  
+
+12.domanda: Are you going to buy anything special soon?  
+risposta: Yes, I’m going to buy a new phone because my old one doesn’t work well anymore.  
+traduzione: Sì, comprerò un nuovo telefono perché il mio vecchio non funziona più bene.  
+
+13.domanda: What are you going to do if you pass your English course?  
+risposta: If I pass my English course, I’m going to celebrate with a dinner and start a new course to reach B2 level.  
+traduzione: Se supererò il corso di inglese, festeggerò con una cena e inizierò un nuovo corso per raggiungere il livello B2.  
+
+14.domanda: Do you think it’s going to rain today?  
+risposta: Yes, it’s going to rain today because the sky is dark and full of clouds.  
+traduzione: Sì, oggi pioverà perché il cielo è scuro e pieno di nuvole.  
+
+15.domanda: What are you going to study or learn next year?  
+risposta: Next year I’m going to study data science and improve my programming skills in Python.  
+traduzione: L’anno prossimo studierò data science e migliorerò le mie competenze di programmazione in Python.  
+
+16.domanda: Are you going to start a new hobby this month?  
+risposta: Yes, I’m going to start drawing classes because I want to learn how to sketch fashion designs.  
+traduzione: Sì, questo mese inizierò un corso di disegno perché voglio imparare a realizzare schizzi di moda.  
+
+17.domanda: What time are you meeting your friends tomorrow?  
+risposta: I’m meeting my friends tomorrow at seven in the evening to have dinner at a pizzeria.  
+traduzione: Domani incontro i miei amici alle sette di sera per cenare in pizzeria.  
+
+18.domanda: Who are you seeing this weekend?  
+risposta: This weekend I’m seeing my aunt who lives in Verona. We’re going to have lunch together.  
+traduzione: Questo fine settimana vedrò mia zia che vive a Verona. Pranzeremo insieme.  
+
+19.domanda: Are you doing anything special tonight?  
+risposta: Tonight I’m meeting a few classmates to watch a film at home and eat pizza.  
+traduzione: Stasera incontro alcuni compagni di corso per guardare un film a casa e mangiare la pizza.  
+
+20.domanda: Where are you going on your next holiday?  
+risposta: I’m going to Spain on my next holiday because I want to visit Barcelona and enjoy the beach.  
+traduzione: Andrò in Spagna per le prossime vacanze perché voglio visitare Barcellona e godermi la spiaggia.  
+
+21.domanda: When are you having your next family dinner?  
+risposta: We are having our next family dinner next Sunday to celebrate my mother’s birthday.  
+traduzione: La prossima cena di famiglia sarà domenica prossima per festeggiare il compleanno di mia madre.  
+
+22.domanda: Are you travelling anywhere next month?  
+risposta: Yes, next month I’m travelling to Florence for a short weekend trip with some friends.  
+traduzione: Sì, il mese prossimo andrò a Firenze per un breve weekend con alcuni amici.  
+
+23.domanda: Who are you having lunch with on Sunday?  
+risposta: On Sunday I’m having lunch with my best friend at a small restaurant near the lake.  
+traduzione: Domenica pranzerò con la mia migliore amica in un piccolo ristorante vicino al lago.  
+
+24domanda: What are you doing after this class?  
+risposta: After this class, I’m going to study for an hour and then walk my dog in the park.  
+traduzione: Dopo questa lezione studierò per un’ora e poi porterò a spasso il mio cane al parco.

@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+target/
+node_modules/
+dist/
+dist-demo/
+*.log
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+e2e-out/

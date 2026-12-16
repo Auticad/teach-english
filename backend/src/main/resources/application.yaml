@@ -1,0 +1,75 @@
+# Configurazione. I segreti NON stanno qui: arrivano da variabili d'ambiente (file .env, mai nel repository).
+spring:
+  config:
+    # sviluppo locale: le variabili si leggono anche dal file .env (CHIAVE=valore, senza apici); se manca nessun errore
+    import: optional:file:.env[.properties]
+  application:
+    name: teach-english
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/teachenglish}
+    username: ${DB_USER:teachenglish}
+    password: ${DB_PASSWORD}          # nessun valore predefinito: senza password l'avvio si ferma con un errore chiaro
+  ai:
+    model:
+      chat: ${AI_PROVIDER:openai}       # fornitore del modello: openai oppure anthropic (una sola chiave serve davvero)
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY:not-configured}
+      base-url: ${ANTHROPIC_BASE_URL:https://api.anthropic.com}
+      chat:
+        options:
+          model: ${AI_ANTHROPIC_MODEL:claude-haiku-5-5}
+          max-tokens: ${AI_ANTHROPIC_MAX_TOKENS:2048}   # Anthropic lo richiede: basta per l'analisi e il riepilogo
+    openai:
+      # se la chiave manca l'app parte lo stesso e il tutor usa le risposte dimostrative (vedi LlmGateway)
+      api-key: ${OPENAI_API_KEY:not-configured}
+      base-url: ${OPENAI_BASE_URL:https://api.openai.com/v1}
+      chat:
+        model: ${AI_OPENAI_MODEL:gpt-6-luna}
+        reasoning-effort: ${AI_OPENAI_REASONING_EFFORT:none}
+  jackson:
+    default-property-inclusion: non_null
+  servlet:
+    multipart:
+      enabled: false
+
+server:
+  port: ${PORT:8080}
+  servlet:
+    session:
+      timeout: 7d
+      cookie:
+        name: TEACH_SESSION
+        http-only: true
+        same-site: lax
+        secure: ${COOKIE_SECURE:false}   # true solo dietro HTTPS
+  error:
+    include-message: never
+    include-stacktrace: never
+    include-binding-errors: never
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: never
+
+app:
+  admin:
+    username: ${ADMIN_USERNAME:admin}
+    password: ${ADMIN_PASSWORD:}          # vuota: ne viene generata una casuale e scritta nel log al primo avvio
+  ai:
+    provider: ${AI_PROVIDER:openai}       # openai | anthropic: stesso valore di spring.ai.model.chat
+    # Tetto di sicurezza (non un limite di studio): 0 = nessun tetto. Modificabile dalle Impostazioni (amministratore).
+    default-daily-max-calls: ${AI_DAILY_MAX_CALLS:200}
+    default-daily-max-cost-usd: ${AI_DAILY_MAX_COST_USD:2}
+    price-in-per-million-usd: ${AI_PRICE_IN_PER_MILLION:0.10}
+    price-out-per-million-usd: ${AI_PRICE_OUT_PER_MILLION:0.50}
+  security:
+    max-failed-logins: 5
+    lockout-minutes: 10
+  timezone: ${TZ:Europe/Rome}

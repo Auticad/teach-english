@@ -1,0 +1,212 @@
+## Casa
+
+1. Q: Where do you live?  
+   A: I live in an apartment in the city.
+      I live in an apartment in Bagnolo city, and my house is in the countryside, 
+      where from my balcony, I can see many trees/where,from my balcony, I have a view of many trees.”
+
+2. Q: What is your favorite room in your house?  
+   A: My favorite room in my apartment is the study, where I keep my books and my personal computer
+
+3. Q: Do you have a garden?  
+   A: No, I don’t have a garden, but I have a big balcony with a view of many trees,
+          I love spending time on my balcony, especially in the mornings, 
+              and I have some beautiful plants there
+
+4. Q: Is your house big or small?  
+   A: My house is quite small, but it’s very comfortable because it’s cozy and well-organized, 
+      and I love the natural light that fills the rooms.
+      Although my house is small, it feels very comfortable thanks to the warm colors and the comfortable furniture.
+
+5. Q: Who do you live with?  
+   A: I live with my parents, my sister who is six years old, and my brother who is twenty years old
+
+6. Q: Do you prefer to live in a house or an apartment?  
+   A: I prefer an apartment because it’s easier to clean and more convenient for me, 
+        especially since I’m currently unemployed.
+
+7. Q: What color are the walls in your bedroom?  
+   A: The walls in my bedroom are light blue. This color is very relaxing 
+       and helps me to stay focused when I read in the evening before falling asleep
+
+8. Q: Do you have your own room?  
+   A: Yes, I have my own room, it’s the study, where I work and keep my books and my personal PC.
+
+9. Q: How many bathrooms are there in your house?  
+   A: In my apartment, there are two bathrooms: one on the ground floor and the other upstairs
+
+10. Q: Do you often invite friends to your home?  
+    A: Yes, I like having friends over for dinner, and after dinner, 
+       we either play on the PlayStation or watch a TV series
+***
+
+### Sport
+
+11. Q: What sports do you play?  
+    A: I play football twice a week and I also swim on weekends.
+
+12. Q: Do you watch sports on TV?  
+    A: I sometimes watch tennis and football on TV, especially during the weekends.
+
+13. Q: Who is your favorite athlete?  
+    A: My favorite athlete is Serena Williams because she is incredibly talented and inspiring.
+
+14. Q: How often do you exercise?  
+    A: I exercise three times a week, usually in the evenings.
+
+15. Q: Do you prefer team sports or individual sports?  
+    A: I prefer team sports because they are more fun and they help build teamwork.
+
+16. Q: Do you go to the gym?  
+    A: No, I prefer working out at home because, after my workout, I enjoy relaxing on the sofa with my dog.
+
+17. Q: Is sport important for you?  
+    A: Yes, it helps me stay healthy and it also boosts my mood. --> Sì, mi aiuta a rimanere in salute e migliora anche il mio umore
+
+18. Q: Have you ever won a medal?  
+    A: I won a swimming medal last year in a regional competition,
+       I was really proud and happy when I won the medal.  --> orgoglioso
+
+19. Q: Do your friends play sports?  
+    A: Yes, most of my friends play basketball, and we often play together.
+
+20. Q: What sport do you find difficult?  
+    A: I find golf very difficult because it requires a lot of precision and patience.
+
+***
+
+### Viaggi
+
+21. Q: Do you like travelling?  
+    A: Yes, I love visiting new places because there are always new cultures, new food, and new museums to explore.
+
+22. Q: Where did you go last summer?  
+    A: I went to Spain with my family, and I visited Barcelona, 
+        where we explored the Sagrada Familia and enjoyed some delicious tapa.
+
+23. Q: Do you prefer travelling by plane or by train?  
+    A: I prefer travelling by train because it’s more relaxing, and I can enjoy the scenery along the way.
+
+24. Q: Have you ever been abroad?  --> 
+    A: Yes, I have been abroad several times. I’ve visited Spain, Portugal, France, 
+            and England, and each trip was a unique experience
+
+25. Q: What country would you like to visit?  
+    A: I would love to visit Japan, especially in March, when the cherry blossoms are in full bloom.”
+
+26. Q: Do you pack your suitcase quickly or slowly?  
+    A: I pack slowly because I like to make sure I don’t forget anything important, 
+         and I enjoy the process of organizing my things.
+
+27. Q: Do you prefer the sea or the mountains? 
+       I prefer the mountains because I love walking around, hiking, and skiing, especially during the winter.
+    A: I prefer the sea, I love swimming.  I like walking around     
+   
+   Escursionismo → Hiking
+
+   Alpinismo → Mountaineering
+
+   Sci → Skiing
+
+   Snowboard → Snowboarding
+
+   Arrampicata su roccia → Rock Climbing
+
+   Mountain bike → Mountain Biking
+
+   Ciaspolate → Snowshoeing
+
+28. Q: Where would you like to travel next?  
+    A: I would like to go to Greece because there are beautiful cities, 
+         stunning beaches, and fascinating museums filled with history
+
+29. Q: Do you use maps when you travel?  
+    A: Yes, I use maps on my phone because they help me find my way easily and discover new places.
+
+30. Q: Have you ever travelled alone?  
+    A: No, I have always traveled with my sister or my family, 
+            and I enjoy the company and shared experiences.
+
+***
+
+### Famiglia
+
+31. Q: How many people are in your family?  
+    A: There are five people in my family, we enjoy spending time together during weekends, 
+       and we often have family dinners.
+
+32. Q: Do you have brothers or sisters?  
+    A: Yes, I have a younger brother and sister.
+         My sister is still in school, and my brother loves playing football.”
+
+33. Q: What does your mother do?  
+    A: She is a housewife. She enjoys cooking and taking care of the home.
+
+34. Q: Do you spend a lot of time with your family?  
+    A: Yes, we have lunch together every weekend, and we really enjoy talking and sharing stories.
+
+35. Q: Who is the oldest person in your family?  
+    A: My grandfather is the oldest. He has many interesting stories from his youth.
+
+36. Q: Do you have a big family?  
+    A: No, my family is quite small. We are very close and spend a lot of time together.
+
+37. Q: What do you like to do with your family?  
+    A: We like to play board games and watch movies.
+       We really enjoy these moments of fun and relaxation together.
+
+38. Q: Is your family very united?  
+    A: Yes, we support each other. We always help each other in difficult times 
+             and celebrate together during happy moments.
+
+39. Q: Do you have any pets?  
+    A: Yes, we have a dog named Zeus and a cat named Torakiki. 
+       They are both very playful and bring a lot of joy to our home.
+
+40. Q: Who cooks in your family?  
+    A: My mother and sometimes my father.
+       They both enjoy preparing traditional dishes and experimenting with new recipes.
+
+***
+
+### Routine
+
+41. Q: What time do you get up in the morning?  dopo preparo la colazione
+    A: I get up at seven o’clock. First, I take my dog for a walk in the park near my house, and afterwards, 
+       I prepare a delicious breakfast with eggs, toast, and fresh fruit
+
+42. Q: Do you have breakfast every day?  
+    A: Yes,I usually have eggs with toast and a glass of milk, 
+           and sometimes I also eat some fruit.
+
+43. Q: What do you usually eat for lunch?  
+    A: I usually eat pasta or rice.
+    I usually eat rice with chicken and spices, but otherwise I eat pasta with sauce.
+
+44. Q: How do you go to school or work?  
+    A: I find driving to work more convenient, but I enjoyed the bus ride when I was in school.
+						Mi è piaciuto il viaggio in autobus quando ero a scuola
+
+45. Q: What do you do after school?  
+    A: After school, I sometimes do my homework for about an hour, 
+        and then I relax on the sofa with my dog, playing with him using a ball for a while
+
+46. Q: Do you watch TV in the evening?  
+    A: Yes, I usually watch news or movies.
+    Yes, I usually watch TV in the evening, and sometimes I watch comedy movies.
+
+47. Q: What time do you go to bed?  
+    A: I go to bed at midnight. Before going to bed, I take my dog out for a walk, 
+        and then I usually read a book or listen to some calming music to relax
+
+48. Q: Do you use your phone a lot?  
+    A: Yes, I use it for social media and to call my friends or my sister
+            I often use applications for artificial intelligence.”
+
+49. Q: Do you tidy your room every day?  
+    A: No, I tidy my room on weekends.
+    No, I tidy my room only once during the weekend
+
+50. Q: What do you do to relax?  
+    A: I read books or listen to music.
+    To relax, I read books on the sofa or listen to music while I work

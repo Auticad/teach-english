@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>teach-english · F4 · Voce</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<style>
+:root{--accent:#e6a817}
+*{box-sizing:border-box}
+body{background:#fff;color:#222;font-family:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6;margin:0}
+main{max-width:860px;margin:0 auto;padding:2rem 1.25rem 4rem}
+h1{font-size:1.9rem;margin:.2rem 0 .3rem}
+h2{color:#e6a817;font-size:1.35rem;margin:2.2rem 0 .6rem;border-bottom:2px solid #f5edd8;padding-bottom:.25rem}
+h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1rem}
+.label{display:inline-block;background:#f5edd8;border-radius:4px;padding:.05rem .5rem;font-size:.8rem;font-weight:600;letter-spacing:.02em}
+.flag{color:#1565c0;font-weight:600}
+code{font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace;font-size:.88em;background:#f0ede8;color:#8b4513;padding:.05rem .3rem;border-radius:3px}
+pre{background:#fffdf0;border-left:3px solid #e6a817;padding:.8rem 1rem;overflow-x:auto;font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace;font-size:.82rem;line-height:1.5;margin:.8rem 0}
+pre code{background:none;color:#222;padding:0;font-size:inherit}
+.kw{color:#b8860b;font-weight:700}.st{color:#2e7d32}.nu{color:#b85c00}.va{color:#6a1b9a;font-style:italic}.cm{color:#6a6a6a;font-style:italic}
+.src{font-size:.78rem;color:#6a6a6a;margin:.8rem 0 -.5rem;font-family:'IBM Plex Mono',monospace}
+.warn{background:#fff8e1;border-left:3px solid #e6a817;padding:.6rem 1rem;margin:1rem 0;border-radius:2px}
+.ok{background:#e8f5e9;border-left:3px solid #2e7d32;padding:.6rem 1rem;margin:1rem 0;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:.8rem 0;font-size:.93rem}
+thead th{background:#fff;color:#e6a817;text-align:left;border-bottom:2px solid #e6a817;padding:.4rem .5rem}
+td{border-bottom:1px solid #eee;padding:.4rem .5rem;vertical-align:top}
+.meta{color:#6a6a6a;font-size:.9rem}
+nav.phases{margin:1rem 0 1.5rem;font-size:.9rem}
+nav.phases a{color:#1565c0;margin-right:.9rem;text-decoration:none}
+nav.phases a.cur{font-weight:700;color:#222}
+@media print{body{font-size:11pt}pre{white-space:pre-wrap;word-break:break-word;break-inside:avoid}table,.warn,.ok,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}nav.phases{display:none}}
+</style></head><body><main>
+<nav class="phases"><a href="F0-infrastruttura.html">F0 Infrastruttura</a><a href="F1-accesso.html">F1 Accesso e sicurezza</a><a href="F2-importazione.html">F2 Importazione contenuti</a><a href="F3-tutor.html">F3 Tutor e modello</a><a href="F4-voce.html" class=cur>F4 Voce</a><a href="F5-lezioni.html">F5 Lezioni e riepilogo</a><a href="F6-ricerca-e-anthropic.html">F6 Ricerca e Anthropic</a><a href="F7-lettura.html">F7 Comprensione di un testo</a><a href="F8-immagini.html">F8 Foto e screenshot</a><a href="F9-demo-pages.html">F9 Demo su GitHub Pages</a></nav>
+<span class="label">F4</span>
+<h1>Voce</h1>
+<p class="meta">Riconoscimento e sintesi del browser, comandi vocali, stop voce, suggerimenti · stato: completa, testata con voce simulata</p>
+<div class="ok"><strong>Sintesi.</strong> La lezione parlata è una macchina a stati pura (stato + evento → nuovo stato + effetti), separata dal microfono e dalla voce del browser. Per questo si prova senza browser: 23 test unitari con microfono, voce, rete e orologio simulati, e 21 controlli in un Chrome reale con microfono e voce simulati. <strong>Non è mai stata provata con un microfono vero né con la voce vera del browser.</strong></div><h2>1. Obiettivo</h2><p>Un dialogo a due vie con le cuffie: il tutor parla, tu rispondi a voce, e puoi interromperlo, farti ripetere, chiedere aiuto o correggere il testo riconosciuto prima dell'invio.</p><h2>2. Le fasi</h2><table><thead><tr><th>Fase</th><th>Significato</th><th>Il microfono ascolta?</th></tr></thead><tbody><tr><td><code>IDLE</code></td><td>pronto; serve un clic per iniziare (il browser vieta la voce senza un gesto dell'utente)</td><td>no</td></tr><tr><td><code>TUTOR_SPEAKING</code></td><td>il tutor sta parlando</td><td>solo se «ascolta mentre parla» è attivo (cuffie): vengono eseguiti solo i comandi</td></tr><tr><td><code>WAITING</code></td><td>tocca a te; parte il conto alla rovescia dei suggerimenti</td><td>sì</td></tr><tr><td><code>LISTENING</code></td><td>stai parlando; il conto alla rovescia si ferma</td><td>sì</td></tr><tr><td><code>CONFIRM</code></td><td>testo riconosciuto, modificabile; invio automatico dopo una pausa</td><td>sì (aggiunge altre frasi al testo)</td></tr><tr><td><code>PROCESSING</code></td><td>invio in corso</td><td>no</td></tr><tr><td><code>PAUSED</code>, <code>ENDED</code></td><td>in pausa; lezione chiusa</td><td>no</td></tr></tbody></table><h2>3. Il cuore: la macchina a stati</h2><p>Esempio, il conto alla rovescia: ogni 250 ms arriva un evento <code>TICK</code>; quando l'attesa raggiunge 1, 2, 3 volte il tempo impostato scatta il suggerimento successivo.</p><div class="src">frontend/src/voice/machine.js</div><pre><code><span class="kw">case</span> <span class="st">&#x27;TICK&#x27;</span>: {
+  <span class="kw">if</span> (state.phase !== <span class="st">&#x27;WAITING&#x27;</span>) <span class="kw">return</span> done(state);
+  <span class="kw">const</span> waitMs = state.waitMs + event.dt;
+  <span class="kw">const</span> next = state.hintLevel + <span class="nu">1</span>;
+  <span class="kw">if</span> (cfg.hintMode === <span class="st">&#x27;AUTO&#x27;</span> &amp;&amp; next &lt;= <span class="nu">3</span> &amp;&amp; waitMs &gt;= next * cfg.hintTimeoutMs) {
+    <span class="kw">return</span> done(
+      { ...state, waitMs, hintLevel: next, phase: <span class="st">&#x27;TUTOR_SPEAKING&#x27;</span>, speakingKind: <span class="st">&#x27;hint&#x27;</span> },
+      [{ type: <span class="st">&#x27;HINT&#x27;</span>, levels: [next] }],
+    );
+  }
+  <span class="kw">return</span> done({ ...state, waitMs });
+}</code></pre><p>Questa funzione non parla e non ascolta: restituisce <em>effetti</em> (parla questo, invia quello, programma un invio) che esegue il controller. È ciò che rende la logica verificabile al millisecondo con orologi finti.</p><h2>4. Dal parlato al testo da inviare</h2><div class="src">frontend/src/voice/machine.js</div><pre><code><span class="kw">case</span> <span class="st">&#x27;FINAL&#x27;</span>: {
+  <span class="kw">const</span> text = (event.text || <span class="st">&#x27;&#x27;</span>).trim();
+  <span class="kw">if</span> (state.phase !== <span class="st">&#x27;WAITING&#x27;</span> &amp;&amp; state.phase !== <span class="st">&#x27;LISTENING&#x27;</span> &amp;&amp; state.phase !== <span class="st">&#x27;CONFIRM&#x27;</span>) <span class="kw">return</span> done(state);
+  <span class="kw">if</span> (!text) <span class="kw">return</span> done({ ...state, phase: state.phase === <span class="st">&#x27;CONFIRM&#x27;</span> ? <span class="st">&#x27;CONFIRM&#x27;</span> : <span class="st">&#x27;WAITING&#x27;</span>, interim: <span class="st">&#x27;&#x27;</span> });
+  <span class="kw">const</span> appended = state.phase === <span class="st">&#x27;CONFIRM&#x27;</span> &amp;&amp; state.transcript ? `<span class="va">${state.transcript}</span> <span class="va">${text}</span>` : text;
+  <span class="kw">const</span> conf =
+    event.confidence == <span class="kw">null</span> ? state.confidence : state.phase === <span class="st">&#x27;CONFIRM&#x27;</span> &amp;&amp; state.confidence != <span class="kw">null</span>
+      ? Math.min(state.confidence, event.confidence)
+      : event.confidence;
+  <span class="kw">const</span> low = conf != <span class="kw">null</span> &amp;&amp; conf &gt; <span class="nu">0</span> &amp;&amp; conf &lt; LOW_CONFIDENCE;
+  <span class="kw">const</span> next = {
+    ...state,
+    phase: <span class="st">&#x27;CONFIRM&#x27;</span>,
+    transcript: appended,
+    interim: <span class="st">&#x27;&#x27;</span>,
+    confidence: conf,
+    lowConfidence: low,
+    inputMode: <span class="st">&#x27;VOICE&#x27;</span>,
+    latencyMs: state.latencyMs ?? state.waitMs,
+    error: <span class="kw">null</span>,
+  };
+  <span class="kw">const</span> autoSend = cfg.autoSendMs &gt; <span class="nu">0</span> &amp;&amp; !low;
+  <span class="kw">return</span> done(next, autoSend ? [{ type: <span class="st">&#x27;CANCEL_SEND&#x27;</span> }, { type: <span class="st">&#x27;SCHEDULE_SEND&#x27;</span>, ms: cfg.autoSendMs }] : [{ type: <span class="st">&#x27;CANCEL_SEND&#x27;</span> }]);
+}</code></pre><ul><li><strong>Pausa a metà risposta</strong>: se parli ancora mentre il testo è in conferma, la frase si accoda invece di sostituirlo.</li><li><strong>Bassa affidabilità</strong> (sotto 0,6): l'invio automatico si disattiva e l'interfaccia ti chiede di controllare il testo. È il segnale più utile che il riconoscimento offre.</li><li><strong>Modifica a mano</strong>: ferma subito l'invio automatico.</li><li><strong>Invio fallito</strong>: la risposta non va persa; resta nella casella e puoi riprovare.</li></ul><h2>5. Suggerimenti</h2><ul><li><strong>Automatici</strong> (predefinito): dopo l'attesa impostata (10 s) il tutor ripete la domanda più piano; dopo altrettanto dà lo schema di frase; poi la risposta modello.</li><li><strong>Solo con il tasto</strong>: il primo tocco ripete la domanda e dà subito lo schema di frase; il successivo dà la risposta modello. Utile soprattutto all'inizio, come chiedevi.</li><li>Il tempo di attesa si regola da 5 a 60 secondi nelle Impostazioni.</li></ul><h2>6. Comandi vocali</h2><p>In inglese (il riconoscitore è en-GB) e validi <strong>solo se sono l'intera frase pronunciata</strong>: «I need help with my homework» è una risposta, «help» è un comando. Si ignorano «please», «ok» e simili.</p><table><thead><tr><th>Comando</th><th>Frasi</th><th>Effetto</th></tr></thead><tbody><tr><td>stop voce</td><td>stop, stop it, be quiet, quiet, stop talking</td><td>ferma <strong>solo la voce del tutor</strong>, e solo mentre parla; in attesa «stop» è testo normale</td></tr><tr><td>fine lezione</td><td>end lesson, end the lesson, finish lesson, stop lesson …</td><td>chiude e prepara il riepilogo</td></tr><tr><td>pausa / ripresa</td><td>pause · resume, continue, go on</td><td>sospende il conto alla rovescia</td></tr><tr><td>ripeti</td><td>repeat, repeat the question, say it again, again</td><td>ripete la domanda piano</td></tr><tr><td>più lento</td><td>slower, slow down, speak slower …</td><td>riduce la velocità di 0,1 fino a 0,6</td></tr><tr><td>aiuto</td><td>hint, help, help me, give me a hint …</td><td>suggerimento</td></tr><tr><td>invia / annulla</td><td>send, send it, submit · cancel, delete, clear, discard</td><td>conferma o scarta il testo riconosciuto</td></tr></tbody></table><p>Anche con il microfono attivo mentre il tutor parla, tutto ciò che non è un comando viene ignorato: così la voce del tutor che rientra nel microfono non diventa una tua «risposta».</p><h2>7. Il controller e gli adattatori</h2><div class="src">frontend/src/voice/controller.js</div><pre><code><span class="kw">function</span> shouldListen() {
+  <span class="kw">if</span> (!speechIn?.supported || state.micDenied) <span class="kw">return</span> <span class="kw">false</span>;
+  <span class="kw">switch</span> (state.phase) {
+    <span class="kw">case</span> <span class="st">&#x27;WAITING&#x27;</span>:
+    <span class="kw">case</span> <span class="st">&#x27;LISTENING&#x27;</span>:
+    <span class="kw">case</span> <span class="st">&#x27;CONFIRM&#x27;</span>:
+      <span class="kw">return</span> <span class="kw">true</span>;
+    <span class="kw">case</span> <span class="st">&#x27;TUTOR_SPEAKING&#x27;</span>:
+      <span class="kw">return</span> !!cfg.listenWhileSpeaking; <span class="cm">// con le cuffie: serve per sentire &quot;stop&quot;</span>
+    <span class="kw">default</span>:
+      <span class="kw">return</span> <span class="kw">false</span>;
+  }
+}</code></pre><table><thead><tr><th>File</th><th>Ruolo</th></tr></thead><tbody><tr><td><code>commands.js</code></td><td>tabella dei comandi e confronto sull'intera frase</td></tr><tr><td><code>machine.js</code></td><td>la funzione pura: stato, eventi, effetti</td></tr><tr><td><code>controller.js</code></td><td>esegue gli effetti; avvia/ferma il microfono; riavvia il riconoscimento quando Chrome lo chiude per silenzio; riceve gli adattatori già pronti</td></tr><tr><td><code>speechIn.js</code></td><td>Web Speech API: riconoscimento en-GB con risultati intermedi</td></tr><tr><td><code>speechOut.js</code></td><td>sintesi: spezza il testo in frasi (<code>chunkText</code>) perché Chrome interrompe i testi lunghi e frasi corte si fermano subito; sceglie la voce en-GB, poi un'altra inglese</td></tr></tbody></table><h2>8. Come è stato provato</h2><table><thead><tr><th>Livello</th><th>Esito</th><th>Cosa copre</th></tr></thead><tbody><tr><td>Test unitari (<code>npm test</code>)</td><td>23 su 23</td><td>comandi; suddivisione del testo e scelta della voce; 18 scenari del controller con orologio finto: suggerimenti a tempo, risposta a voce, pause, bassa affidabilità, «stop» solo mentre parla, «end lesson», invio fallito, microfono negato, riavvio del riconoscimento</td></tr><tr><td>Prova nel browser (<code>e2e/smoke.py</code>)</td><td>21 su 21</td><td>Chrome reale contro il backend reale con microfono e voce simulati: accesso, importazione, lezione, modifica del testo, invio automatico, correzione che arriva dopo, comando «hint», traduzione, riepilogo, impostazioni</td></tr></tbody></table><p>I test devono saper <em>fallire</em>. Per verificarlo ho introdotto di proposito due guasti nella macchina (suggerimenti che scattano subito; invio automatico anche con bassa affidabilità): i test relativi hanno fallito, poi ho ripristinato il codice.</p><h3>Due errori trovati dalla prova nel browser</h3><ul><li>Il contatore mostrava «domanda 0 / 3» durante la prima domanda: il backend conta da 0 e l'interfaccia mostrava il valore grezzo. Ora mostra la domanda corrente.</li><li>Nel riepilogo compariva l'intestazione YAML del file markdown come testo. Ora si nasconde a schermo e resta nel file scaricato.</li></ul><div class="warn"><strong>Cosa non è verificato.</strong> (1) La qualità reale del riconoscimento en-GB di Chrome con il tuo microfono e il tuo accento. (2) L'eco: con le cuffie il microfono non sente il tutor, senza cuffie sì; per questo l'ascolto durante la voce si può disattivare. (3) Le voci disponibili cambiano da PC a PC: se manca una voce en-GB l'app usa un'altra inglese. (4) Il comportamento di Edge. (5) La pronuncia <strong>non è valutata</strong>: l'app lo dichiara nell'interfaccia, perché il riconoscimento restituisce testo; una frase capita indica intelligibilità, non correttezza.</div><div class="warn"><strong>Privacy.</strong> Il riconoscimento è quello del browser: in Chrome l'audio viene inviato al servizio di Google per la trascrizione. Il server dell'app riceve solo il testo. Lo dice anche la pagina della lezione.</div>
+</main></body></html>

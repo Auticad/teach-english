@@ -1,0 +1,56 @@
+# Avvio: copia .env.example in .env, compila almeno DB_PASSWORD, poi:  docker compose up -d --build
+# Tutte le porte sono legate a 127.0.0.1: l'app è raggiungibile solo da questo PC.
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: teachenglish
+      POSTGRES_USER: teachenglish
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Imposta DB_PASSWORD nel file .env}
+    volumes:
+      - teach_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U teachenglish -d teachenglish"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    ports:
+      - "127.0.0.1:5433:5432"
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/teachenglish
+      DB_USER: teachenglish
+      DB_PASSWORD: ${DB_PASSWORD:?Imposta DB_PASSWORD nel file .env}
+      AI_PROVIDER: ${AI_PROVIDER:-openai}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-not-configured}
+      AI_ANTHROPIC_MODEL: ${AI_ANTHROPIC_MODEL:-claude-haiku-5-5}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-not-configured}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-https://api.openai.com/v1}
+      AI_OPENAI_MODEL: ${AI_OPENAI_MODEL:-gpt-6-luna}
+      AI_DAILY_MAX_CALLS: ${AI_DAILY_MAX_CALLS:-200}
+      AI_DAILY_MAX_COST_USD: ${AI_DAILY_MAX_COST_USD:-2}
+      AI_PRICE_IN_PER_MILLION: ${AI_PRICE_IN_PER_MILLION:-0.10}
+      AI_PRICE_OUT_PER_MILLION: ${AI_PRICE_OUT_PER_MILLION:-0.50}
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-admin}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      COOKIE_SECURE: "false"
+      TZ: Europe/Rome
+    # nessuna porta pubblicata: il backend è raggiungibile solo dal frontend (nginx) nella rete interna
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "127.0.0.1:8088:80"
+
+volumes:
+  teach_db:

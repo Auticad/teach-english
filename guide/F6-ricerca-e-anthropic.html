@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>teach-english · F6 · Ricerca e fornitore Anthropic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<style>
+:root{--accent:#e6a817}
+*{box-sizing:border-box}
+body{background:#fff;color:#222;font-family:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6;margin:0}
+main{max-width:860px;margin:0 auto;padding:2rem 1.25rem 4rem}
+h1{font-size:1.9rem;margin:.2rem 0 .3rem}
+h2{color:#e6a817;font-size:1.35rem;margin:2.2rem 0 .6rem;border-bottom:2px solid #f5edd8;padding-bottom:.25rem}
+h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1rem}
+.label{display:inline-block;background:#f5edd8;border-radius:4px;padding:.05rem .5rem;font-size:.8rem;font-weight:600;letter-spacing:.02em}
+.flag{color:#1565c0;font-weight:600}
+code{font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace;font-size:.88em;background:#f0ede8;color:#8b4513;padding:.05rem .3rem;border-radius:3px}
+pre{background:#fffdf0;border-left:3px solid #e6a817;padding:.8rem 1rem;overflow-x:auto;font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace;font-size:.82rem;line-height:1.5;margin:.8rem 0}
+pre code{background:none;color:#222;padding:0;font-size:inherit}
+.kw{color:#b8860b;font-weight:700}.st{color:#2e7d32}.nu{color:#b85c00}.va{color:#6a1b9a;font-style:italic}.cm{color:#6a6a6a;font-style:italic}
+.src{font-size:.78rem;color:#6a6a6a;margin:.8rem 0 -.5rem;font-family:'IBM Plex Mono',monospace}
+.warn{background:#fff8e1;border-left:3px solid #e6a817;padding:.6rem 1rem;margin:1rem 0;border-radius:2px}
+.ok{background:#e8f5e9;border-left:3px solid #2e7d32;padding:.6rem 1rem;margin:1rem 0;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:.8rem 0;font-size:.93rem}
+thead th{background:#fff;color:#e6a817;text-align:left;border-bottom:2px solid #e6a817;padding:.4rem .5rem}
+td{border-bottom:1px solid #eee;padding:.4rem .5rem;vertical-align:top}
+.meta{color:#6a6a6a;font-size:.9rem}
+nav.phases{margin:1rem 0 1.5rem;font-size:.9rem}
+nav.phases a{color:#1565c0;margin-right:.9rem;text-decoration:none}
+nav.phases a.cur{font-weight:700;color:#222}
+@media print{body{font-size:11pt}pre{white-space:pre-wrap;word-break:break-word;break-inside:avoid}table,.warn,.ok,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}nav.phases{display:none}}
+</style></head><body><main>
+<nav class="phases"><a href="F0-infrastruttura.html">F0 Infrastruttura</a><a href="F1-accesso.html">F1 Accesso e sicurezza</a><a href="F2-importazione.html">F2 Importazione contenuti</a><a href="F3-tutor.html">F3 Tutor e modello</a><a href="F4-voce.html">F4 Voce</a><a href="F5-lezioni.html">F5 Lezioni e riepilogo</a><a href="F6-ricerca-e-anthropic.html" class=cur>F6 Ricerca e Anthropic</a><a href="F7-lettura.html">F7 Comprensione di un testo</a><a href="F8-immagini.html">F8 Foto e screenshot</a><a href="F9-demo-pages.html">F9 Demo su GitHub Pages</a></nav>
+<span class="label">F6</span>
+<h1>Ricerca nelle lezioni e fornitore Anthropic</h1>
+<p class="meta">Archivio consultabile per data, contesto e parola chiave · scelta del fornitore del modello · stato: completa, testata</p>
+<div class="ok"><strong>Sintesi.</strong> I riepiloghi delle lezioni concluse erano già salvati nel database (volume Docker <code>teach_db</code>) e non si perdono chiudendo l'app o riavviando i contenitori. Questa fase aggiunge la ricerca nella pagina Lezioni: per intervallo di date, per contesto (struttura grammaticale o argomento), per parola chiave, per tipo e per stato. Aggiunge inoltre il secondo fornitore del modello: con <code>AI_PROVIDER=anthropic</code> l'app usa la chiave Anthropic.</div>
+
+<h2>1. Cosa viene salvato, e cosa no</h2>
+<p>Alla chiusura la lezione scrive due campi in <code>tutor_session</code>: <code>debrief_json</code> (il riepilogo strutturato) e <code>summary_md</code> (il markdown mostrato e scaricabile). Dialogo e correzioni stanno nelle tabelle <code>turn</code> e <code>correction</code>.</p>
+<table><thead><tr><th>Situazione</th><th>Esito</th></tr></thead><tbody>
+<tr><td>Lezione chiusa con «Termina lezione» o «end lesson»</td><td>riepilogo salvato per sempre (fino a che non la elimini tu)</td></tr>
+<tr><td>Chiudi il browser o l'app senza terminare la lezione</td><td>dialogo e correzioni restano; il riepilogo non esiste ancora. La lezione compare come «aperta»: apri Lezioni e premi «Riprendi», poi terminala</td></tr>
+<tr><td><code>docker compose down</code> o riavvio del PC</td><td>nessuna perdita: il volume resta</td></tr>
+<tr><td><code>docker compose down -v</code></td><td class="flag">cancella il volume e quindi tutte le lezioni</td></tr>
+</tbody></table>
+<div class="warn">Il volume non è una copia di sicurezza. Se le lezioni contano, ogni tanto scarica i riepiloghi in markdown dalla pagina della lezione (o fai un dump del database con <code>docker compose exec db pg_dump -U teachenglish teachenglish &gt; backup.sql</code>).</div>
+
+<h2>2. La ricerca</h2>
+<p>L'elenco è <code>GET /api/sessions</code> con parametri facoltativi, che si combinano con AND. Si vedono solo le lezioni dell'utente collegato.</p>
+<table><thead><tr><th>Parametro</th><th>Significato</th></tr></thead><tbody>
+<tr><td><code>from</code>, <code>to</code></td><td>date <code>AAAA-MM-GG</code>, estremi inclusi, giorni nel fuso <code>Europe/Rome</code>; intervallo rovesciato = errore 400</td></tr>
+<tr><td><code>context</code></td><td>argomento o struttura grammaticale uguali al valore scelto (l'elenco dei valori è in <code>GET /api/sessions/contexts</code>)</td></tr>
+<tr><td><code>mode</code>, <code>status</code></td><td><code>INTERVIEW</code> / <code>FREE</code>; <code>ACTIVE</code> / <code>ENDED</code></td></tr>
+<tr><td><code>q</code></td><td>parole chiave: ogni parola deve comparire in almeno un punto tra riepilogo, argomento, struttura, testo del dialogo, correzioni (originale, corretto, spiegazione); maiuscole ignorate</td></tr>
+</tbody></table>
+<div class="src">tutor/TutorRepo.java</div>
+<pre><code><span class="cm">// per ogni parola: OR tra i campi, AND tra le parole</span>
+<span class="kw">for</span> (String word : f.q().toLowerCase(Locale.ROOT).trim().split(<span class="st">&quot;\\s+&quot;</span>)) {
+    params.put(k, <span class="st">&quot;%&quot;</span> + word.replace(<span class="st">&quot;!&quot;</span>, <span class="st">&quot;!!&quot;</span>).replace(<span class="st">&quot;%&quot;</span>, <span class="st">&quot;!%&quot;</span>).replace(<span class="st">&quot;_&quot;</span>, <span class="st">&quot;!_&quot;</span>) + <span class="st">&quot;%&quot;</span>);
+    sql.append(<span class="st">&quot; AND (lower(coalesce(s.summary_md, '')) LIKE :&quot;</span>).append(k).append(<span class="st">&quot; ESCAPE '!'&quot;</span>)
+       .append(<span class="st">&quot; OR EXISTS (SELECT 1 FROM turn t WHERE t.session_id = s.id AND lower(t.text) LIKE :&quot;</span>)...
+       .append(<span class="st">&quot; OR EXISTS (SELECT 1 FROM correction c WHERE c.session_id = s.id AND (...)))&quot;</span>);
+}</code></pre>
+<p>Le parole sono sempre <strong>parametri</strong>, mai testo incollato nell'SQL: nessuna iniezione. I caratteri <code>%</code> e <code>_</code> digitati dall'utente valgono come testo, non come caratteri jolly. Il risultato è limitato alle 200 lezioni più recenti.</p>
+<div class="warn"><strong>Limite noto.</strong> La ricerca ignora le maiuscole ma non gli accenti («perché» e «perche» sono parole diverse) e cerca la sequenza di lettere, non la radice: «travel» trova «travelling», non «trip». Per un archivio personale di poche centinaia di lezioni va bene; con migliaia converrebbe una ricerca testuale di PostgreSQL con indice.</div>
+
+<h2>3. L'interfaccia</h2>
+<p>Nella pagina Lezioni, sopra l'elenco, c'è il riquadro «Cerca nelle lezioni»: parola chiave (parte dopo una breve pausa di scrittura), due date, contesto, tipo, stato e il pulsante «Azzera». Con almeno un filtro attivo compare il numero di lezioni trovate. Se la data finale precede quella iniziale compare un avviso e la richiesta non parte. La costruzione della query sta in <code>src/lessonQuery.js</code>, con test propri: i filtri vuoti non vengono inviati.</p>
+
+<h2>4. Il fornitore Anthropic</h2>
+<p>Un solo parametro sceglie il fornitore: <code>AI_PROVIDER</code> (<code>openai</code> predefinito, oppure <code>anthropic</code>). Spring AI attiva solo il fornitore scelto (<code>spring.ai.model.chat</code>), quindi le due chiavi non si confondono.</p>
+<div class="src">.env</div>
+<pre><code><span class="va">AI_PROVIDER</span>=anthropic
+<span class="va">ANTHROPIC_API_KEY</span>=sk-ant-...
+<span class="va">AI_ANTHROPIC_MODEL</span>=claude-haiku-5-5
+<span class="va">AI_PRICE_IN_PER_MILLION</span>=<span class="nu">0.10</span>
+<span class="va">AI_PRICE_OUT_PER_MILLION</span>=<span class="nu">0.50</span></code></pre>
+<table><thead><tr><th>Modello</th><th>Id API</th><th>Input / output per milione di token</th></tr></thead><tbody>
+<tr><td>Claude Haiku 5.5</td><td><code>claude-haiku-5-5</code></td><td>0,10 / 0,50 USD (prompt fino a 100.000 token; oltre, 0,50 / 2,50)</td></tr>
+<tr><td>Claude Sonnet 5.5</td><td><code>claude-sonnet-5-5</code></td><td>2 / 10 USD</td></tr>
+</tbody></table>
+<p class="meta">Id e prezzi: listino Anthropic e riepiloghi di terze parti consultati il 16/12/2026; verificali sul listino prima di fidarti della stima di costo. Le richieste dell'app sono brevi, molto sotto i 100.000 token.</p>
+<div class="src">ai/LlmConfig.java</div>
+<pre><code><span class="kw">switch</span> (provider) {
+    <span class="kw">case</span> <span class="st">&quot;openai&quot;</span>    -&gt; { keyName = <span class="st">&quot;OPENAI_API_KEY&quot;</span>;    key = openaiKey;    model = openaiModel; }
+    <span class="kw">case</span> <span class="st">&quot;anthropic&quot;</span> -&gt; { keyName = <span class="st">&quot;ANTHROPIC_API_KEY&quot;</span>; key = anthropicKey; model = anthropicModel; }
+    <span class="kw">default</span> -&gt; <span class="kw">throw new</span> IllegalStateException(<span class="st">&quot;AI_PROVIDER non valido: ...&quot;</span>);
+}
+<span class="cm">// chiave mancante del fornitore scelto: modalità dimostrativa, mai la chiave dell'altro fornitore</span></code></pre>
+<ul>
+<li>Il codice del tutor non cambia: passa sempre da <code>LlmGateway</code>.</li>
+<li>Anthropic richiede un limite di token in uscita: <code>AI_ANTHROPIC_MAX_TOKENS</code>, predefinito 2048, sufficiente per analisi e riepilogo.</li>
+<li>Tetto giornaliero e stima del costo valgono per qualsiasi fornitore; i prezzi si impostano a mano in <code>.env</code> perché cambiano da modello a modello.</li>
+<li>Per tornare a OpenAI basta <code>AI_PROVIDER=openai</code> e riavviare i contenitori.</li>
+</ul>
+<div class="warn"><strong>Cosa è verificato e cosa no.</strong> Un test fa partire l'app con <code>AI_PROVIDER=anthropic</code> contro un piccolo server locale che imita l'API Anthropic: verifica percorso <code>/v1/messages</code>, chiave nell'intestazione <code>x-api-key</code>, modello, limite di token, lettura della risposta e dei token. Non è mai stata fatta una chiamata con una chiave Anthropic vera: la prima lezione reale è la prova definitiva.</div>
+
+<h2>5. Prove eseguite</h2>
+<table><thead><tr><th>Prova</th><th>Esito</th></tr></thead><tbody>
+<tr><td>Backend: ricerca per parola chiave, più parole, caratteri jolly, contesto, stato, tipo, date, intervallo rovesciato, separazione tra utenti</td><td>superata</td></tr>
+<tr><td>Backend: fornitore Anthropic (server locale), chiave mancante, fornitore sconosciuto</td><td>superata</td></tr>
+<tr><td>Frontend: costruzione della query e filtri (vitest)</td><td>superata</td></tr>
+<tr><td>Browser reale con voce simulata: elenco, filtro per stato, parola chiave senza risultati, «Azzera», intervallo date non valido</td><td>superata</td></tr>
+<tr><td>PostgreSQL reale, Docker, chiamata reale ad Anthropic</td><td class="flag">non verificate da me</td></tr>
+</tbody></table>
+</main></body></html>

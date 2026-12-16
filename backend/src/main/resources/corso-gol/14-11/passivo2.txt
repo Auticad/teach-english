@@ -1,0 +1,85 @@
+domanda: 1. They wash the company cars every Friday.  
+risposta: The company cars are washed every Friday. Workers use soap and water in the parking lot. This keeps them clean for business trips and meetings.  
+traduzione della risposta in italiano: Le auto aziendali vengono lavate ogni venerdì. I lavoratori usano sapone e acqua nel parcheggio. Questo le tiene pulite per viaggi di lavoro e riunioni.
+
+domanda: 2. Someone designed this logo last year.  
+risposta: This logo was designed last year. A graphic artist created it with bright colors. Now it appears on all company products.  
+traduzione della risposta in italiano: Questo logo è stato progettato l'anno scorso. Un grafico l'ha creato con colori vivaci. Ora appare su tutti i prodotti aziendali.
+
+domanda: 3. They will check the invoices tomorrow.  
+risposta: The invoices will be checked tomorrow. Accountants look for errors in the office. Payments go out after approval.  
+traduzione della risposta in italiano: Le fatture saranno controllate domani. I contabili cercano errori in ufficio. I pagamenti escono dopo l'approvazione.
+
+domanda: 4. The technician is installing the new printer right now.  
+risposta: The new printer is being installed by the technician right now. Cables connect to the network in the room. Printing starts soon.  
+traduzione della risposta in italiano: La nuova stampante sta essendo installata dal tecnico proprio ora. I cavi si collegano alla rete nella stanza. La stampa inizia presto.
+
+domanda: 5. You must follow the instructions carefully.  
+risposta: The instructions must be followed carefully. Steps explain how to assemble the furniture. Mistakes can damage the parts.  
+traduzione della risposta in italiano: Le istruzioni devono essere seguite con cura. I passi spiegano come assemblare i mobili. Gli errori possono danneggiare i pezzi.
+
+domanda: 6. They are testing the equipment at the moment.  
+risposta: The equipment is being tested at the moment. Engineers measure speed and safety in the lab. Results come in one hour.  
+traduzione della risposta in italiano: L'attrezzatura sta essendo testata al momento. Ingegneri misurano velocità e sicurezza in laboratorio. I risultati arrivano in un'ora.
+
+domanda: 7. Someone broke the door handle yesterday.  
+risposta: The door handle was broken yesterday. It fell off during a busy meeting. A repairman fixes it today.  
+traduzione della risposta in italiano: La maniglia della porta è stata rotta ieri. È caduta durante una riunione affollata. Un riparatore la sistema oggi.
+
+domanda: 8. They will sign the contract next week.  
+risposta: The contract will be signed next week. Lawyers review terms in the office first. Then business partnership starts officially.  
+traduzione della risposta in italiano: Il contratto sarà firmato la prossima settimana. Avvocati rivedono i termini in ufficio prima. Poi la partnership commerciale inizia ufficialmente.
+
+domanda: 9. You can recycle these materials.  
+risposta: These materials can be recycled. Paper and plastic go into blue bins outside. This helps the environment every day.  
+traduzione della risposta in italiano: Questi materiali possono essere riciclati. Carta e plastica vanno nei bidoni blu fuori. Questo aiuta l'ambiente ogni giorno.
+
+domanda: 10. They don’t answer emails after 6 p.m.  
+risposta: Emails are not answered after 6 p.m. Staff finish work and go home. Replies come the next morning.  
+traduzione della risposta in italiano: Le email non vengono risposte dopo le 18. Il personale finisce il lavoro e va a casa. Le risposte arrivano il mattino dopo.
+
+domanda: 11. The chef isn’t cooking the main dish yet.  
+risposta: The main dish isn’t being cooked by the chef yet. Ingredients wait on the kitchen counter. Dinner service begins at seven.  
+traduzione della risposta in italiano: Il piatto principale non sta essendo cucinato dal cuoco ancora. Gli ingredienti aspettano sul bancone della cucina. Il servizio cena inizia alle sette.
+
+domanda: 12. They should review the file again.  
+risposta: The file should be reviewed again. Important data needs double checking for accuracy. Managers decide changes tomorrow.  
+traduzione della risposta in italiano: Il file dovrebbe essere rivisto di nuovo. Dati importanti necessitano doppio controllo per accuratezza. I manager decidono cambiamenti domani.
+
+domanda: 13. Someone cleaned the meeting room this morning.  
+risposta: The meeting room was cleaned this morning. Tables shine and chairs are straight. Coffee cups are in the trash.  
+traduzione della risposta in italiano: La sala riunioni è stata pulita questa mattina. Tavoli brillano e sedie sono dritte. Tazze di caffè sono nella spazzatura.
+
+domanda: 14. They aren’t going to renovate the office this year.  
+risposta: The office isn’t going to be renovated this year. Budget goes to new computers instead. Walls stay the same color.  
+traduzione della risposta in italiano: L'ufficio non sarà rinnovato quest'anno. Il budget va a nuovi computer invece. Le pareti restano dello stesso colore.
+
+domanda: 15. You must not enter this area.  
+risposta: This area must not be entered. Danger signs and locks protect machines inside. Only trained staff go there.  
+traduzione della risposta in italiano: Quest'area non deve essere entrata. Cartelli di pericolo e serrature proteggono macchine dentro. Solo personale addestrato ci va.
+
+domanda: 16. They opened the new branch last month.  
+risposta: The new branch was opened last month. Customers shop for clothes and shoes there. Sales grow every week now.  
+traduzione della risposta in italiano: La nuova filiale è stata aperta il mese scorso. I clienti comprano vestiti e scarpe lì. Le vendite crescono ogni settimana ora.
+
+domanda: 17. Someone will prepare the report this afternoon.  
+risposta: The report will be prepared this afternoon. Data from sales is collected first. The boss reads it tomorrow morning.  
+traduzione della risposta in italiano: Il rapporto sarà preparato questo pomeriggio. Dati dalle vendite sono raccolti prima. Il capo lo legge domani mattina.
+
+domanda: 18. They aren’t shipping any orders today.  
+risposta: No orders are being shipped today. Warehouse staff take inventory count. Trucks load again tomorrow morning.  
+traduzione della risposta in italiano: Nessun ordine sta essendo spedito oggi. Il personale del magazzino fa conteggio inventario. I camion caricano di nuovo domani mattina.
+
+domanda: 19. You can’t use my laptop.  
+risposta: My laptop can’t be used. Personal files and work documents are inside. Borrow the office computer instead.  
+traduzione della risposta in italiano: Il mio laptop non può essere usato. File personali e documenti di lavoro sono dentro. Prendi in prestito il computer dell'ufficio invece.
+
+domanda: They publish the price list every January.  
+risposta: The price list is published every January. New costs for products appear online and in stores. Customers plan budgets early.  
+traduzione della risposta in italiano: La lista prezzi è pubblicata ogni gennaio. Nuovi costi per prodotti appaiono online e nei negozi. I clienti pianificano budget presto.
+
+
+
+
+
+

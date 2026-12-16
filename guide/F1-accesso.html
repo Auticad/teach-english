@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>teach-english · F1 · Accesso e sicurezza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<style>
+:root{--accent:#e6a817}
+*{box-sizing:border-box}
+body{background:#fff;color:#222;font-family:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6;margin:0}
+main{max-width:860px;margin:0 auto;padding:2rem 1.25rem 4rem}
+h1{font-size:1.9rem;margin:.2rem 0 .3rem}
+h2{color:#e6a817;font-size:1.35rem;margin:2.2rem 0 .6rem;border-bottom:2px solid #f5edd8;padding-bottom:.25rem}
+h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1rem}
+.label{display:inline-block;background:#f5edd8;border-radius:4px;padding:.05rem .5rem;font-size:.8rem;font-weight:600;letter-spacing:.02em}
+.flag{color:#1565c0;font-weight:600}
+code{font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace;font-size:.88em;background:#f0ede8;color:#8b4513;padding:.05rem .3rem;border-radius:3px}
+pre{background:#fffdf0;border-left:3px solid #e6a817;padding:.8rem 1rem;overflow-x:auto;font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace;font-size:.82rem;line-height:1.5;margin:.8rem 0}
+pre code{background:none;color:#222;padding:0;font-size:inherit}
+.kw{color:#b8860b;font-weight:700}.st{color:#2e7d32}.nu{color:#b85c00}.va{color:#6a1b9a;font-style:italic}.cm{color:#6a6a6a;font-style:italic}
+.src{font-size:.78rem;color:#6a6a6a;margin:.8rem 0 -.5rem;font-family:'IBM Plex Mono',monospace}
+.warn{background:#fff8e1;border-left:3px solid #e6a817;padding:.6rem 1rem;margin:1rem 0;border-radius:2px}
+.ok{background:#e8f5e9;border-left:3px solid #2e7d32;padding:.6rem 1rem;margin:1rem 0;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:.8rem 0;font-size:.93rem}
+thead th{background:#fff;color:#e6a817;text-align:left;border-bottom:2px solid #e6a817;padding:.4rem .5rem}
+td{border-bottom:1px solid #eee;padding:.4rem .5rem;vertical-align:top}
+.meta{color:#6a6a6a;font-size:.9rem}
+nav.phases{margin:1rem 0 1.5rem;font-size:.9rem}
+nav.phases a{color:#1565c0;margin-right:.9rem;text-decoration:none}
+nav.phases a.cur{font-weight:700;color:#222}
+@media print{body{font-size:11pt}pre{white-space:pre-wrap;word-break:break-word;break-inside:avoid}table,.warn,.ok,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}nav.phases{display:none}}
+</style></head><body><main>
+<nav class="phases"><a href="F0-infrastruttura.html">F0 Infrastruttura</a><a href="F1-accesso.html" class=cur>F1 Accesso e sicurezza</a><a href="F2-importazione.html">F2 Importazione contenuti</a><a href="F3-tutor.html">F3 Tutor e modello</a><a href="F4-voce.html">F4 Voce</a><a href="F5-lezioni.html">F5 Lezioni e riepilogo</a><a href="F6-ricerca-e-anthropic.html">F6 Ricerca e Anthropic</a><a href="F7-lettura.html">F7 Comprensione di un testo</a><a href="F8-immagini.html">F8 Foto e screenshot</a><a href="F9-demo-pages.html">F9 Demo su GitHub Pages</a></nav>
+<span class="label">F1</span>
+<h1>Accesso e sicurezza</h1>
+<p class="meta">Sessione lato server, CSRF, ruoli, utenti creati dall'amministratore · stato: completa, testata</p>
+<div class="ok"><strong>Sintesi.</strong> L'accesso usa una sessione lato server (cookie <code>TEACH_SESSION</code>, non leggibile da JavaScript) e una protezione CSRF a doppio cookie. Gli utenti li crea solo l'amministratore. Tutto il resto delle API è chiuso per impostazione predefinita. La fase ha 12 test automatici che passano.</div><h2>1. Obiettivo</h2><p>Un'app pensata per un solo utente, ma con la possibilità di aggiungerne altri, che dovrà poter stare anche su Internet senza che chiunque possa registrarsi o consumare il credito del modello. Per questo non esiste una registrazione pubblica.</p><h2>2. Come funziona, passo per passo</h2><ol><li>Il browser chiama <code>GET /api/auth/csrf</code>: il server risponde 204 e imposta il cookie <code>XSRF-TOKEN</code>, leggibile dalla pagina.</li><li>Ogni richiesta che modifica dati (POST, PUT, PATCH, DELETE) rimanda quel valore nell'intestazione <code>X-XSRF-TOKEN</code>. Un sito malevolo può far partire la richiesta dal tuo browser ma non può leggere il cookie, quindi non può compilare l'intestazione.</li><li><code>POST /api/auth/login</code> verifica le credenziali (BCrypt, costo 11), cambia l'identificativo di sessione (contro la fissazione di sessione) e imposta il cookie <code>TEACH_SESSION</code>, HttpOnly e SameSite=Lax.</li><li>Le richieste successive portano il cookie di sessione; <code>GET /api/auth/me</code> dice chi sei.</li><li><code>POST /api/auth/logout</code> invalida la sessione.</li></ol><h2>3. La catena di sicurezza</h2><div class="src">backend/src/main/java/io/github/auticad/teachenglish/config/SecurityConfig.java</div><pre><code>SecurityFilterChain filterChain(HttpSecurity http, SecurityContextRepository contextRepository) <span class="kw">throws</span> Exception {
+    CookieCsrfTokenRepository csrf = CookieCsrfTokenRepository.withHttpOnlyFalse();
+    csrf.setCookiePath(<span class="st">&quot;/&quot;</span>);
+    http
+            .securityContext(c -&gt; c.securityContextRepository(contextRepository))
+            .csrf(c -&gt; c.csrfTokenRepository(csrf).csrfTokenRequestHandler(<span class="kw">new</span> CsrfTokenRequestAttributeHandler()))
+            .addFilterAfter(<span class="kw">new</span> CsrfCookieFilter(), BasicAuthenticationFilter.<span class="kw">class</span>)
+            .formLogin(f -&gt; f.disable())
+            .httpBasic(b -&gt; b.disable())
+            .logout(l -&gt; l.disable())
+            .sessionManagement(s -&gt; s.sessionFixation(f -&gt; f.changeSessionId()))
+            .headers(h -&gt; h.frameOptions(f -&gt; f.deny()).contentTypeOptions(c -&gt; {
+            }))
+            .exceptionHandling(e -&gt; e.authenticationEntryPoint(<span class="kw">new</span> HttpStatusEntryPoint(HttpStatus.UNAUTHORIZED)))
+            .authorizeHttpRequests(a -&gt; a
+                    .requestMatchers(<span class="st">&quot;/actuator/health&quot;</span>, <span class="st">&quot;/actuator/health/**&quot;</span>).permitAll()
+                    .requestMatchers(<span class="st">&quot;/api/auth/csrf&quot;</span>, <span class="st">&quot;/api/auth/login&quot;</span>).permitAll()
+                    .requestMatchers(<span class="st">&quot;/api/admin/**&quot;</span>).hasRole(<span class="st">&quot;ADMIN&quot;</span>)
+                    .requestMatchers(<span class="st">&quot;/api/**&quot;</span>).authenticated()
+                    .anyRequest().denyAll());
+    <span class="kw">return</span> http.build();
+}</code></pre><p>La regola finale <code>anyRequest().denyAll()</code> è la più importante: un endpoint dimenticato è chiuso, non aperto. Senza login le API rispondono 401 (non una pagina di accesso), perché il client è un'applicazione React.</p><h2>4. Il lato client</h2><div class="src">frontend/src/api.js</div><pre><code><span class="kw">async</span> <span class="kw">function</span> request(method, url, body, { raw = <span class="kw">false</span> } = {}) {
+  <span class="kw">const</span> headers = { Accept: <span class="st">&#x27;application/json&#x27;</span> };
+  <span class="kw">const</span> unsafe = method !== <span class="st">&#x27;GET&#x27;</span>;
+  <span class="kw">if</span> (unsafe) {
+    <span class="kw">await</span> ensureCsrf();
+    <span class="kw">const</span> token = readCookie(<span class="st">&#x27;XSRF-TOKEN&#x27;</span>);
+    <span class="kw">if</span> (token) headers[<span class="st">&#x27;X-XSRF-TOKEN&#x27;</span>] = token;
+  }
+  <span class="kw">if</span> (body !== <span class="kw">undefined</span>) headers[<span class="st">&#x27;Content-Type&#x27;</span>] = <span class="st">&#x27;application/json&#x27;</span>;
+  <span class="kw">let</span> res;
+  <span class="kw">try</span> {
+    res = <span class="kw">await</span> fetch(url, { method, headers, credentials: <span class="st">&#x27;same-origin&#x27;</span>, body: body === <span class="kw">undefined</span> ? <span class="kw">undefined</span> : JSON.stringify(body) });
+  } <span class="kw">catch</span> {
+    <span class="kw">throw</span> <span class="kw">new</span> ApiError(<span class="nu">0</span>, <span class="st">&#x27;Server non raggiungibile. Controlla che il backend sia avviato.&#x27;</span>);
+  }
+  <span class="kw">if</span> (res.status === <span class="nu">204</span>) <span class="kw">return</span> <span class="kw">null</span>;
+  <span class="kw">if</span> (raw) {
+    <span class="kw">if</span> (!res.ok) <span class="kw">throw</span> <span class="kw">new</span> ApiError(res.status, <span class="st">&#x27;Richiesta non riuscita&#x27;</span>);
+    <span class="kw">return</span> res.text();
+  }
+  <span class="kw">const</span> text = <span class="kw">await</span> res.text();
+  <span class="kw">let</span> data = <span class="kw">null</span>;
+  <span class="kw">try</span> {
+    data = text ? JSON.parse(text) : <span class="kw">null</span>;
+  } <span class="kw">catch</span> {
+    data = <span class="kw">null</span>;
+  }
+  <span class="kw">if</span> (!res.ok) {
+    <span class="kw">const</span> msg = data?.message || data?.error || (res.status === <span class="nu">401</span> ? <span class="st">&#x27;Sessione scaduta: accedi di nuovo.&#x27;</span> : `Errore <span class="va">${res.status}</span>`);
+    <span class="kw">throw</span> <span class="kw">new</span> ApiError(res.status, msg, data);
+  }
+  <span class="kw">return</span> data;
+}</code></pre><p>Il client chiede il cookie CSRF solo se non c'è già, e lo allega solo alle richieste che modificano dati. Un 401 diventa il messaggio «Sessione scaduta: accedi di nuovo».</p><h2>5. Regole su password e tentativi</h2><table><thead><tr><th>Regola</th><th>Valore</th><th>Dove</th></tr></thead><tbody><tr><td>Lunghezza minima</td><td>10 caratteri; nessuna regola su maiuscole o simboli</td><td><code>PasswordPolicy</code></td></tr><tr><td>Tentativi falliti</td><td>5 (3 nei test), poi blocco di 10 minuti per quel nome utente</td><td><code>LoginThrottle</code>, in memoria</td></tr><tr><td>Messaggio di errore</td><td>Generico e identico per password errata, utente inesistente e account disattivato: non rivela quali utenti esistono</td><td><code>AuthController</code></td></tr><tr><td>Amministratore iniziale</td><td>Dalle variabili d'ambiente; se la password manca ne viene generata una casuale e scritta nel log</td><td><code>AdminBootstrap</code></td></tr><tr><td>Disattivare un utente</td><td>Non si può disattivare se stessi né l'ultimo amministratore</td><td><code>AdminUserController</code></td></tr></tbody></table><div class="warn"><strong>Limite noto.</strong> Il contatore dei tentativi è in memoria: si azzera al riavvio del backend e vale per singola istanza. Per un uso personale è accettabile; con più istanze servirebbe uno stato condiviso.</div><h2>6. Ruoli e API</h2><table><thead><tr><th>Percorso</th><th>Chi può</th></tr></thead><tbody><tr><td><code>/actuator/health</code>, <code>/api/auth/csrf</code>, <code>/api/auth/login</code></td><td>chiunque</td></tr><tr><td><code>/api/admin/**</code> (utenti, limiti, importazione)</td><td>solo ADMIN</td></tr><tr><td><code>/api/**</code> (lezioni, profilo, contenuti)</td><td>utenti autenticati</td></tr><tr><td>qualsiasi altro percorso</td><td>nessuno</td></tr></tbody></table><h2>7. Test</h2><table><thead><tr><th>Prova</th><th>Cosa dimostra</th></tr></thead><tbody><tr><td>senza login le API rispondono 401</td><td>le API sono chiuse</td></tr><tr><td>login senza token CSRF rifiutato</td><td>la protezione CSRF è attiva</td></tr><tr><td>login corretto: cookie HttpOnly</td><td>la sessione non è leggibile da script</td></tr><tr><td>password errata: 401 generico</td><td>nessuna fuga di informazioni sull'esistenza dell'utente</td></tr><tr><td>troppi tentativi: blocco</td><td>il blocco funziona</td></tr><tr><td>utente normale su <code>/api/admin</code>: 403</td><td>i ruoli sono applicati</td></tr><tr><td>password corta o utente duplicato rifiutati</td><td>la validazione funziona</td></tr><tr><td>ultimo admin non disattivabile</td><td>non ci si può chiudere fuori</td></tr><tr><td>utente disattivato: stessa risposta di un utente inesistente</td><td>nessuna enumerazione degli utenti</td></tr><tr><td>logout chiude la sessione</td><td>la sessione viene invalidata</td></tr><tr><td>il cookie <code>XSRF-TOKEN</code> viene davvero scritto</td><td>prova a parte, in un contesto isolato</td></tr></tbody></table><h3>Un errore istruttivo</h3><p>Il test del cookie CSRF falliva solo quando girava insieme agli altri. Dopo una diagnosi con un test d'appoggio ho trovato la causa: la funzione di test <code>csrf()</code> sostituisce in modo permanente il deposito del token nel filtro condiviso tra i test. Il cookie era scritto correttamente dall'app; era il test a vedere un filtro modificato. Soluzione: un contesto separato per quel test, senza <code>csrf()</code>. Non ho indebolito l'app per far passare il test.</p><div class="warn"><strong>Correzione fatta durante il lavoro.</strong> In una prima versione un account disattivato riceveva «Account disattivato» (403) prima ancora della verifica della password: bastava provare nomi utente per scoprire quali esistevano. Ora la risposta è la stessa di una password errata, e un test lo verifica.</div><h2>8. Da sapere</h2><ul><li>Con HTTPS davanti all'app imposta <code>COOKIE_SECURE=true</code>: con HTTP semplice (uso locale) deve restare <code>false</code>, altrimenti il browser non rimanda il cookie.</li><li>Nessuna chiave o password è nel codice o nel repository: arrivano dall'ambiente.</li><li>Il blocco dei tentativi e il CSRF sono provati con test automatici, non con un test di penetrazione: non è una garanzia di sicurezza assoluta.</li></ul>
+</main></body></html>

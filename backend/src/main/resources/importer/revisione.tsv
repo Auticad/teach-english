@@ -1,0 +1,179 @@
+# Revisione manuale dei contenuti del corso (importer/ContentCleaner).
+# Colonne: AZIONE<TAB>TIPO<TAB>testo originale<TAB>nuovo testo<TAB>nuova traduzione<TAB>nuovo esempio
+# "=" = invariato. DROP: elemento scartato. ADD: elemento aggiunto (il testo originale è il nuovo termine).
+DROP	QUESTION	What’s going on here?	=	=	=
+DROP	QUESTION	I have lost my keys. Can you help me find them?	=	=	=
+DROP	QUESTION	I’ve lost my keys. Can you help me find them?	=	=	=
+DROP	QUESTION	Can you pick up my sister from school today?	=	=	=
+DROP	QUESTION	Do you think the baby takes after his mum or his dad?	=	=	=
+DROP	QUESTION	I will call the client later, okay?	=	=	=
+DROP	QUESTION	Would you like me to provide a brief summary of the grammar points and new vocabulary for review?	=	=	=
+DROP	QUESTION	Can you pick me up at the station at 6 p.m.?	=	=	=
+DROP	QUESTION	I will help you with the report, okay?	=	=	=
+DROP	QUESTION	Can you turn up the radio?	=	=	=
+DROP	QUESTION	Can you turn up the TV?	=	=	=
+DROP	QUESTION	What will you buy if you get your next salary soon?	=	=	=
+DROP	QUESTION	Can you bring back the book I lent you last week?	=	=	=
+DROP	QUESTION	Can you fill in this form with your personal details?	=	=	=
+DROP	QUESTION	Puoi fill in this form with your personal details?	=	=	=
+DROP	QUESTION	May I sit here?	=	=	=
+DROP	QUESTION	May I ask you a question?	=	=	=
+DROP	QUESTION	Would you like a cup of coffee?	=	=	=
+DROP	QUESTION	Should we start the lesson now?	=	=	=
+DROP	QUESTION	May I open the window?	=	=	=
+DROP	QUESTION	Could you help me with this form, please?	=	=	=
+DROP	QUESTION	May I borrow your car for the weekend?	=	=	=
+DROP	VOCAB	i have difficulty with pronunciation	=	=	=
+DROP	VOCAB	accordo   auricolari -->  headphones	=	=	=
+DROP	VOCAB	present continuous.	=	=	=
+DROP	VOCAB	going to”.	=	=	=
+DROP	VOCAB	will”.	=	=	=
+DROP	VOCAB	broken fault	=	=	=
+DROP	VOCAB	i'm getting	=	=	=
+DROP	VOCAB	deal	=	=	=
+DROP	VOCAB	but fine	=	=	=
+DROP	SENTENCE	disponibili  sono sempre disponibile quando mi chiami --> I'm always available when you call me	=	=	=
+DROP	SENTENCE	I’ve never forgotten my first day at this job.	=	=	=
+DROP	SENTENCE	domanda: What were you doing when something funny or strange happened recently?  spaventare	=	=	=
+DROP	SENTENCE	Yes, I’m going to Portugal for a few days with my family. We want to visit Lisbon, see the ocean, and try the famous pastries. dolci	=	=	=
+DROP	SENTENCE	domanda: What will you buy if you get your next salary soon?  check	=	=	=
+DROP	SENTENCE	Question: What would you do if you lost your phone while travelling?    dico le parolacce	=	=	=
+DROP	SENTENCE	Question: If you were the mayor of your city, what would you improve? pulire le strade	=	=	=
+DROP	SENTENCE	domanda: What would you do if you found a wallet in the street?  magari	=	=	=
+FIX	QUESTION	When are you going to start your next holiday?	When are you going to go on your next holiday?	=	=
+FIX	QUESTION	Might you go out tonight?	Do you think you might go out tonight?	=	=
+FIX	QUESTION	Might you change jobs soon?	Do you think you might change jobs soon?	=	=
+FIX	QUESTION	Must you work on weekends?	Do you have to work on weekends?	=	=
+FIX	VOCAB	break down	=	Guastarsi; crollare; scoppiare a piangere; scomporre (un problema)	=
+FIX	VOCAB	break in	=	Irrompere; rodare (scarpe, motore); ammorbidire con l'uso	=
+FIX	VOCAB	break into	=	Introdursi con la forza; mettersi a (fare qualcosa)	=
+FIX	VOCAB	break out	=	Scoppiare (guerra, incendio); evadere	=
+FIX	VOCAB	bring up	=	Allevare; sollevare (un argomento); vomitare	=
+FIX	VOCAB	burst out	=	Scoppiare (a ridere, a piangere); sbottare	=
+FIX	VOCAB	call in	=	Chiamare (un professionista); passare a trovare; telefonare; richiedere la restituzione (di un prestito)	=
+FIX	VOCAB	come on	=	Provarci, fare delle avances; fare progressi	=
+FIX	VOCAB	get at	=	Arrivare a; alludere a; prendersela con qualcuno	=
+FIX	VOCAB	go down with	=	Prendersi (una malattia)	=
+FIX	VOCAB	look round /	look round	=	=
+FIX	VOCAB	point out	=	Indicare; far notare	=
+FIX	VOCAB	see off	=	Salutare, accompagnare alla partenza; scacciare	=
+FIX	VOCAB	stay out	=	Passare la notte fuori	=
+FIX	VOCAB	take away	=	Sottrarre; portare via; prendere cibo da asporto	=
+FIX	VOCAB	take to	=	Affezionarsi; prendere a fare (un'abitudine)	=
+FIX	VOCAB	talk over	=	Discutere di (qualcosa); parlare sopra a qualcuno	=
+FIX	VOCAB	think through	=	Riflettere a fondo	=
+FIX	VOCAB	turn out	=	Rivelarsi, risultare; presentarsi, accorrere	=
+FIX	VOCAB	great animals of the past	=	grandi animali del passato	=
+FIX	VOCAB	many things to learn	=	tante cose da imparare	=
+FIX	VOCAB	i was fired  /  dismiss	I was fired	mi hanno licenziato	=
+FIX	VOCAB	hang on	=	aspettare (esclamazione: «un attimo!»)	=
+FIX	VOCAB	broke my leg	I broke my leg	mi sono rotto una gamba	=
+FIX	VOCAB	i was going to	I was going to	avevo intenzione di	=
+FIX	VOCAB	employed	=	occupato, assunto	=
+FIX	VOCAB	moved to	=	trasferito a	=
+FIX	VOCAB	difficulty with pronunciation	=	difficoltà con la pronuncia	=
+FIX	VOCAB	foglie	leaves	foglie	=
+FIX	VOCAB	sorry for the delay	=	scusa per il ritardo	=
+FIX	VOCAB	comes to visit me	=	viene a trovarmi	=
+FIX	VOCAB	washing machine poi  verso le 16	washing machine	lavatrice	=
+FIX	VOCAB	after	after	dopo	=
+FIX	VOCAB	poin out	point out	=	=
+FIX	VOCAB	mmake up for	make up for	=	He made up for his mistake by helping a lot.
+FIX	VOCAB	vegan restaurant	=	ristorante vegano	=
+FIX	VOCAB	available	=	disponibile	=
+FIX	VOCAB	make his brother laugh	=	far ridere suo fratello	=
+FIX	VOCAB	toothache	toothache	mal di denti	=
+FIX	VOCAB	mainly	mainly	principalmente	=
+FIX	VOCAB	he went to another class	=	È andato in un'altra classe	=
+FIX	VOCAB	to lecture	=	fare lezione; fare la predica	=
+FIX	VOCAB	concern	concern	preoccupazione	=
+FIX	VOCAB	sweeping the floor	sweep the floor	spazzare il pavimento	=
+FIX	VOCAB	i'm leaving now	=	sto andando via	=
+FIX	VOCAB	luggage   valigia --> suitcase	luggage	bagaglio	=
+FIX	VOCAB	so matter how far	no matter how far	non importa quanto lontano	=
+FIX	VOCAB	and nothing else matter	nothing else matters	nient'altro conta	=
+FIX	VOCAB	to be going to	be going to	stare per; avere intenzione di	=
+FIX	VOCAB	to look forward to	look forward to	non vedere l'ora di	=
+FIX	VOCAB	busiest time	=	l'orario più affollato	=
+FIX	VOCAB	for a while	=	per un po'	=
+FIX	VOCAB	purchase, buy, shop	=	acquistare, comprare; fare acquisti	=
+FIX	VOCAB	slipping out of your hands	slip out of your hands	scivolare dalle tue mani	=
+FIX	VOCAB	you are out of line	=	stai esagerando	=
+FIX	VOCAB	gomma a terra	flat tyre	gomma a terra	=
+FIX	VOCAB	jewellery	jewellery	gioielli	=
+FIX	VOCAB	i dig you	=	mi piaci (slang)	=
+FIX	VOCAB	i'll put them on	=	me le metto	=
+FIX	VOCAB	put together	=	assemblare / mettere insieme	=
+FIX	VOCAB	hang mon a second	hang on a second	aspetta un secondo	=
+FIX	VOCAB	edge	=	bordo, margine	=
+FIX	VOCAB	cliff edge	=	bordo di una scogliera	=
+FIX	VOCAB	cheat sheet	=	promemoria, bigino	=
+FIX	VOCAB	i have got long	I've got plenty of time	ho molto tempo	=
+FIX	SENTENCE	I take the dog out for needs, for a walk	I take the dog out for a walk and to do his business	porto il cane fuori per una passeggiata e per i suoi bisogni	=
+FIX	SENTENCE	I'm having trouble concentrating, I find it hard to focus	I'm having trouble concentrating; I find it hard to focus	faccio fatica a concentrarmi; trovo difficile restare concentrato	=
+FIX	SENTENCE	I have writer's block because I don't have much imagination	I have writer's block because I don't have much imagination	ho il blocco dello scrittore perché non ho molta fantasia	=
+FIX	SENTENCE	They were not paying attention when the teacher was explaining the exercise.	=	Non stavano prestando attenzione quando l’insegnante stava spiegando l’esercizio.	=
+FIX	SENTENCE	On Saturdays, I hang out with my friends at the park.	=	Il sabato esco con i miei amici al parco.	=
+FIX	SENTENCE	It’s hard to keep up with my homework of English cvourse.	It’s hard to keep up with my homework for the English course.	È difficile tenere il passo con i compiti del corso di inglese.	=
+FIX	SENTENCE	The police will look into about the crash	The police will look into the crash	La polizia indagherà sull'incidente.	=
+FIX	SENTENCE	last night I repeated English late	Last night I practised English until late	Ieri sera ho ripassato l'inglese fino a tardi.	=
+FIX	SENTENCE	I'm not very capable of speaking actively	I'm not very good at speaking English actively	Non sono molto bravo a parlare inglese in modo attivo.	=
+FIX	SENTENCE	I need to repeat several times	I need to repeat things several times	ho bisogno di ripetere le cose più volte	=
+FIX	SENTENCE	risposta: Yes, I forgot my cousin’s birthday last month. I felt really bad about it.  caratteristica	Yes, I forgot my cousin’s birthday last month. I felt really bad about it.	Sì, ho dimenticato il compleanno di mio cugino il mese scorso. Mi sono sentito davvero male.	=
+FIX	SENTENCE	I took(take) the dog out for his needs	I took the dog out to do his business	ho portato il cane fuori per i suoi bisogni	=
+FIX	SENTENCE	so how have you been?	So, how have you been?	allora, come te la sei passata?	=
+FIX	SENTENCE	I should probably have remembered that on	I should probably have remembered that	Probabilmente avrei dovuto ricordarmelo.	=
+FIX	SENTENCE	how long have you had it for?	=	da quanto tempo ce l'hai?	=
+FIX	SENTENCE	he took him to the hospital	He took him to the hospital	lo ha portato in ospedale	=
+FIX	SENTENCE	I can’t put up with his bad jokes anymore.	=	Non sopporto più le sue battute stupide.	=
+FIX	SENTENCE	She set up a new business with her friend.	=	Ha avviato una nuova attività con la sua amica.	=
+FIX	SENTENCE	Could you turn down the music, please?	=	Potresti abbassare la musica, per favore?	=
+FIX	SENTENCE	I didn't drive because I don't have a license	I didn't drive because I don't have a license	non ho guidato perché non ho la patente	=
+FIX	SENTENCE	It made me realize how important it is to think carefully before making such choices.	=	Mi ha fatto capire quanto sia importante riflettere con attenzione prima di fare scelte simili.	=
+FIX	SENTENCE	Yesterday evening i did some shopping.....	Yesterday evening I did some shopping	Ieri sera ho fatto un po' di shopping.	=
+FIX	SENTENCE	I took(take) my dog out for a walk	I took my dog out for a walk	ho portato il mio cane fuori per una passeggiata	=
+FIX	SENTENCE	beautiful city where I would like to live	It is a beautiful city where I would like to live	È una bella città dove mi piacerebbe vivere.	=
+FIX	SENTENCE	I’m tired. I think I will go to bed early tonight.	=	Sono stanco. Credo che andrò a letto presto stasera.	=
+FIX	SENTENCE	We are having a team meeting tomorrow morning.	=	Abbiamo una riunione di squadra domani mattina.	=
+FIX	SENTENCE	Don’t worry, I will send the email right now.	=	Non ti preoccupare, invio subito l'email.	=
+FIX	SENTENCE	I will check the delivery date when I get home.	=	Controllerò la data di consegna quando arrivo a casa.	=
+FIX	SENTENCE	come home for meals, dinner - lunch - breakfast	come home for meals (dinner, lunch, breakfast)	tornare a casa per i pasti (cena, pranzo, colazione)	=
+FIX	SENTENCE	I feel cold in my head because I have no hair	My head feels cold because I have no hair	ho freddo alla testa perché non ho capelli	=
+FIX	SENTENCE	to cost an arm and a leg	=	costare un occhio della testa	=
+FIX	SENTENCE	If it rains tomorrow, we will move the meeting inside.  will have	If it rains tomorrow, we will move the meeting inside.	=	=
+FIX	SENTENCE	If the boss arrives early, she will greet everyone in the office.  will offer the coffee	If the boss arrives early, she will greet everyone in the office.	Se il capo arriva presto, saluterà tutti in ufficio.	=
+FIX	SENTENCE	If we lived by the sea, we would go swimming every day.	=	Se vivessimo vicino al mare, andremmo a nuotare ogni giorno.	=
+FIX	SENTENCE	If the shop is still open, I will buy some milk on my way home.	=	Se il negozio è ancora aperto, comprerò del latte sulla strada di casa.	=
+FIX	SENTENCE	because I'm not used to it  premised	Because I'm not used to it	perché non sono abituato	=
+FIX	SENTENCE	We need to work out a solution before the deadline.	=	Dobbiamo trovare una soluzione prima della scadenza.	=
+FIX	SENTENCE	to be in relationship with someone	to be in a relationship with someone	=	=
+FIX	SENTENCE	The music was too quiet, so I asked the DJ to turn up the volume.	=	La musica era troppo bassa, quindi ho chiesto al DJ di alzare il volume.	=
+FIX	SENTENCE	She goes to the gym every day to work out and stay in shape.	=	Va in palestra ogni giorno per allenarsi e restare in forma.	=
+FIX	SENTENCE	He’s in a meeting right now, but I’ll ask him to call back later.	=	È in riunione ora, ma gli chiederò di richiamare più tardi.	=
+FIX	SENTENCE	We will start the lesson on time -as long as- everyone arrives early.	=	Inizieremo la lezione in orario purché tutti arrivino presto.	=
+FIX	SENTENCE	-As long as- the weather is nice, we will have lunch outside.	=	Purché il tempo sia bello, pranzeremo all'aperto.	=
+FIX	SENTENCE	-As long as- confirm today, the reservation will stay active.	As long as you confirm today, the reservation will stay active.	Purché tu confermi oggi, la prenotazione resterà attiva.	=
+FIX	SENTENCE	You must wash these vegetables before eating them.	=	=	These vegetables must be washed before they are eaten.
+FIX	SENTENCE	The shop is opened at 9 a.m.	The shop opens at 9 a.m.	Il negozio apre alle 9.	=
+FIX	SENTENCE	how about a dvd then?	How about a DVD, then?	che ne dici di un DVD, allora?	=
+FIX	SENTENCE	I would like to learn to play the guitar this year.  bisogni cane imparare	I would like to learn to play the guitar this year.	=	=
+FIX	SENTENCE	I can’t dance very well. swim / dance / sing in tune	I can’t dance very well.	=	=
+FIX	SENTENCE	I could cook at home to save more money. pochi soldi	I could cook at home to save more money.	=	=
+FIX	SENTENCE	This week, I must remember to finish an important project and send the final report to my manager before the deadline.	=	Questa settimana devo ricordarmi di finire un progetto importante e inviare il rapporto finale al mio capo prima della scadenza.	=
+FIX	SENTENCE	She came up with a great idea for the project.	=	Ha avuto una grande idea per il progetto.	=
+FIX	SENTENCE	We need to come up with new marketing strategies.	=	Dobbiamo trovare nuove strategie di marketing.	=
+ADD	VOCAB	play board games	=	giocare a giochi da tavolo	=
+ADD	VOCAB	arrangement	=	accordo	=
+ADD	VOCAB	headphones	=	auricolari	=
+ADD	VOCAB	or so	=	circa	=
+ADD	VOCAB	yet	=	ancora	=
+ADD	SENTENCE	He is allergic to nuts.	=	È allergico alle noci.	=
+ADD	VOCAB	suitcase	=	valigia	=
+ADD	VOCAB	earrings	=	orecchini	=
+ADD	VOCAB	characteristic	=	caratteristica	=
+ADD	VOCAB	scare	=	spaventare	=
+ADD	VOCAB	swear	=	dire parolacce, imprecare	=
+ADD	VOCAB	sweep the streets	=	spazzare le strade	=
+ADD	VOCAB	maybe	=	magari	=
+ADD	SENTENCE	How bad is it?	=	Quanto è grave?	=
+FIX	SENTENCE	I can’t dance very well, but I enjoy it when I go to parties with friends.	=	Non so ballare molto bene, ma mi diverto quando vado alle feste con gli amici.	=

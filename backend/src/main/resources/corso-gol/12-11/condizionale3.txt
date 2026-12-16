@@ -1,0 +1,59 @@
+1.domanda: What do you usually do if you feel stressed?  
+risposta: When I feel stressed, I usually take a break, go for a walk, or listen to music to decompress and clear my mind.  
+traduzione: Quando mi sento stressato, faccio una pausa, vado a fare una passeggiata o ascolto musica per rilassarmi e svuotare la mente.
+
+2.domanda: If you don’t drink coffee in the morning, how do you feel?  
+risposta: If I don’t drink coffee in the morning, I feel tired, lose focus, and sometimes get a mild headache until I’ve had something to drink.  
+traduzione: Se non bevo caffè al mattino, mi sento stanco, perdo concentrazione e a volte ho un leggero mal di testa finché non bevo qualcosa.
+
+3.domanda: What happens if you go to bed late?  
+risposta: If I go to bed late, I sleep in, miss my alarm, and wake up in a bad mood, which makes the whole day harder.  
+traduzione: Se vado a letto tardi, dormo fino a tardi, perdo la sveglia e mi sveglio di cattivo umore, il che rende l’intera giornata più difficile.
+
+4.domanda: If it rains all day, what do people usually do in your town?  
+risposta: If it rains all day, people usually stay indoors, watch TV, or cancel their plans and relax at home.  
+traduzione: Se piove tutto il giorno, le persone rimangono a casa, guardano la TV o annullano i piani e si rilassano.
+
+5.domanda: What do you do if your internet stops working?  
+risposta: If my internet stops working, I call the company, restart the router, and sometimes use my phone’s mobile data to stay connected.  
+traduzione: Se la mia connessione internet si interrompe, chiamo l’azienda, riavvio il router e a volte uso i dati del cellulare per restare connesso.
+
+6.domanda: If it rains tomorrow, what will you do?  
+risposta: If it rains tomorrow, I will stay home, watch a film, and maybe go shopping later if the rain stops in the afternoon.  
+traduzione: Se domani piove, rimarrò a casa, guarderò un film e forse andrò a fare shopping più tardi se smette di piovere nel pomeriggio.
+
+7.domanda: What will you buy if you get your next salary soon?  
+risposta: If I get my next salary soon, I will save some money, buy new clothes, and treat myself to dinner at my favorite restaurant.  
+traduzione: Se ricevo lo stipendio presto, metterò da parte un po’ di soldi, comprerò vestiti nuovi e mi farò una cena al mio ristorante preferito.
+
+8.domanda: If your friend invites you out tonight, will you go?  
+risposta: If my friend invites me out tonight, I will accept the invitation if I’m not too tired, and we’ll meet for a drink and chat.  
+traduzione: Se un amico mi invita a uscire stanotte, accetterò l’invito se non sono troppo stanco e andremo a bere qualcosa e chiacchierare.
+
+9.domanda: If you finish work early, how will you spend the evening?  
+risposta: If I finish work early, I will cook dinner, go for a short run, and then call my family to catch up.  
+traduzione: Se finisco il lavoro prima, preparerò la cena, farò una breve corsa e poi chiamerò la mia famiglia per aggiornarmi.
+
+10.domanda: If your boss gives you more work, what will you say?  
+risposta: If my boss gives me more work, I will ask for help to prioritize tasks and explain that I want to do a good job without missing deadlines.  
+traduzione: Se il mio capo mi dà più lavoro, chiederò aiuto per stabilire le priorità e spiegherò che voglio fare bene il mio lavoro senza perdere le scadenze.
+
+11.domanda: If you won a free holiday, where would you go?  
+risposta: If I won a free holiday, I would travel abroad to an island and relax on the beach with a good book and the sound of the waves.  
+traduzione: Se vincessi una vacanza gratuita, andrei all’estero su un’isola e mi rilasserei sulla spiaggia con un buon libro e il rumore delle onde.
+
+12.domanda: What would you do if you lost your phone while travelling?  
+risposta: If I lost my phone while travelling, I would report it, buy a cheap new one, and call the hotel to ask for help with my plans.  
+traduzione: Se perdessi il telefono mentre viaggio, lo segnalerei, comprerei un telefono economico nuovo e chiamerei l’hotel per chiedere aiuto con i miei piani.
+
+13.domanda: If you had more free time, what new skill would you learn?  
+risposta: If I had more free time, I would take a course and learn to paint because I think it would help me relax and express myself.  
+traduzione: Se avessi più tempo libero, seguirei un corso e imparerei a dipingere perché penso che mi aiuterebbe a rilassarmi e a esprimermi.
+
+14.domanda: If you could change one thing about your job, what would it be?  
+risposta: If I could change one thing about my job, I would work fewer hours so I have more time to rest, exercise, and enjoy life outside work.  
+traduzione: Se potessi cambiare una cosa del mio lavoro, lavorerei meno ore così avrei più tempo per riposare, fare sport e godermi la vita fuori dal lavoro.
+
+15.domanda: If you were the mayor of your city, what would you improve?  
+risposta: If I were the mayor of my city, I would fix the roads, create more green spaces, and reduce traffic to make the city cleaner and safer for everyone.  
+traduzione: Se fossi il sindaco della mia città, riparerei le strade, creerei più spazi verdi e ridurrei il traffico per rendere la città più pulita e sicura per tutti.

@@ -1,0 +1,95 @@
+1domanda: What will you do if you win a free holiday?  
+risposta: If I win a free holiday, I will go to Japan because I’ve always dreamed of visiting Tokyo and seeing traditional temples.  
+traduzione: Se vincessi una vacanza gratuita, andrei in Giappone perché ho sempre sognato di visitare Tokyo e vedere i templi tradizionali.  
+
+2domanda: Do you think people will stop using cash in the future?  
+risposta: Yes, I think people will stop using cash and pay mainly with cards or smartphones because it’s faster and safer.  
+traduzione: Sì, penso che la gente smetterà di usare contanti e pagherà soprattutto con carte o smartphone perché è più veloce e sicuro.  
+
+3domanda: Will you stay in touch with your classmates after the course?  
+risposta: Yes, I will stay in touch with some classmates through WhatsApp and maybe meet sometimes for coffee.  
+traduzione: Sì, resterò in contatto con alcuni compagni di corso tramite WhatsApp e magari ci vedremo qualche volta per un caffè.  
+
+4domanda: How will technology change your daily life in ten years?  
+risposta: Technology will make daily life easier with smarter devices, better communication, and more remote work opportunities.  
+traduzione: La tecnologia renderà la vita quotidiana più facile con dispositivi più intelligenti, una migliore comunicazione e più opportunità di lavoro a distanza.  
+
+5domanda: Will you go out if you finish work early today?  
+risposta: If I finish work early today, I will go for a walk in the park or meet a friend for a coffee.  
+traduzione: Se finisco il lavoro presto oggi, andrò a fare una passeggiata al parco o incontrerò un’amica per un caffè.  
+
+6domanda: Do you think electric cars will replace petrol cars soon?  
+risposta: Yes, I think electric cars will replace petrol cars in a few years because they are better for the environment.  
+traduzione: Sì, penso che le auto elettriche sostituiranno presto quelle a benzina perché sono migliori per l’ambiente.  
+
+7domanda: Will you call your family after class?  
+risposta: Yes, I will call my mother after class to tell her about my day and how my lesson went.  
+traduzione: Sì, chiamerò mia madre dopo la lezione per raccontarle la mia giornata e com’è andata la lezione.  
+
+8domanda: What will you buy if you get a bonus at work?  
+risposta: If I get a bonus at work, I will buy a new laptop for studying and doing data analysis.  
+traduzione: Se riceverò un bonus al lavoro, comprerò un nuovo computer portatile per studiare e fare analisi dei dati.  
+
+9domanda: What are you going to do next weekend?  
+risposta: Next weekend I’m going to visit my parents and spend some time in the countryside.  
+traduzione: Il prossimo fine settimana andrò a trovare i miei genitori e passerò un po’ di tempo in campagna.  
+
+10domanda: Are you going to watch anything interesting tonight?  
+risposta: Yes, I’m going to watch a documentary about space exploration on Netflix.  
+traduzione: Sì, stasera guarderò un documentario sull’esplorazione spaziale su Netflix.  
+
+11domanda: Who are you going to invite to your next birthday party?  
+risposta: I’m going to invite my closest friends and my cousins for dinner and music at home.  
+traduzione: Inviterò i miei amici più stretti e i miei cugini per una cena con musica a casa.  
+
+12domanda: What are you going to wear to your next special event?  
+risposta: I’m going to wear a white shirt, black trousers, and stylish shoes to look elegant.  
+traduzione: Indosserò una camicia bianca, pantaloni neri e scarpe eleganti per avere un aspetto curato.  
+
+13domanda: Are you going to visit any new places this year?  
+risposta: Yes, I’m going to visit Florence for a weekend because I want to see the museums and architecture.  
+traduzione: Sì, visiterò Firenze per un weekend perché voglio vedere i musei e l’architettura.  
+
+14domanda: What are you going to study or improve this winter?  
+risposta: This winter I’m going to improve my English pronunciation and study more programming in Python.  
+traduzione: Quest’inverno migliorerò la mia pronuncia inglese e studierò di più la programmazione in Python.  
+
+15domanda: Do you think it’s going to snow this month?  
+risposta: No, I don’t think it’s going to snow this month because the weather is still too warm.  
+traduzione: No, non penso che nevicherà questo mese perché il tempo è ancora troppo caldo.  
+
+16domanda: What are you going to cook for lunch tomorrow?  
+risposta: Tomorrow I’m going to cook spaghetti with vegetables and a small salad.  
+traduzione: Domani cucinerò spaghetti con verdure e un’insalata leggera.  
+
+17domanda: Who are you meeting after work today?  
+risposta: I’m meeting my friend Anna after work to go shopping and have a coffee together.  
+traduzione: Dopo il lavoro incontrerò la mia amica Anna per fare shopping e prendere un caffè insieme.  
+
+18domanda: Are you having a day off next week?  
+risposta: Yes, I’m having a day off on Friday, and I’m planning to relax and watch a movie.  
+traduzione: Sì, avrò un giorno libero venerdì e ho in programma di rilassarmi e guardare un film.  
+
+19domanda: Where are you going for your next long weekend?  
+risposta: For my next long weekend, I’m going to Lake Garda with some friends for a short trip.  
+traduzione: Per il mio prossimo weekend lungo andrò al Lago di Garda con alcuni amici per una breve vacanza.  
+
+20domanda: When are you seeing your friends again?  
+risposta: I’m seeing my friends again next Saturday for dinner at a small restaurant in town.  
+traduzione: Rivedrò i miei amici sabato prossimo per una cena in un piccolo ristorante in città.  
+
+21domanda: Are you doing anything exciting this Friday?  
+risposta: Yes, this Friday I’m going to a concert in Mantua with two friends from my English class.  
+traduzione: Sì, questo venerdì andrò a un concerto a Mantova con due amici del corso di inglese.  
+
+22domanda: Who are you travelling with on your next trip?  
+risposta: I’m travelling with my best friend because we enjoy discovering new places together.  
+traduzione: Viaggerò con il mio migliore amico perché ci piace scoprire nuovi posti insieme.  
+
+23domanda: What time are you having dinner tonight?  
+risposta: I’m having dinner around eight o’clock because I want to finish my homework first.  
+traduzione: Cenerò verso le otto perché voglio finire i compiti prima.  
+
+24domanda: Where are you staying on your next holiday?  
+risposta: I’m staying in a small hotel near the beach because I want to relax and enjoy the sea view.  
+traduzione: Soggiornerò in un piccolo hotel vicino alla spiaggia perché voglio rilassarmi e godermi la vista sul mare.

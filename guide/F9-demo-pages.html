@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>teach-english · F9 · Demo su GitHub Pages</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap">
+<style>
+:root{--accent:#e6a817}
+*{box-sizing:border-box}
+body{background:#fff;color:#222;font-family:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6;margin:0}
+main{max-width:860px;margin:0 auto;padding:2rem 1.25rem 4rem}
+h1{font-size:1.9rem;margin:.2rem 0 .3rem}
+h2{color:#e6a817;font-size:1.35rem;margin:2.2rem 0 .6rem;border-bottom:2px solid #f5edd8;padding-bottom:.25rem}
+h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+p,li{font-size:1rem}
+.label{display:inline-block;background:#f5edd8;border-radius:4px;padding:.05rem .5rem;font-size:.8rem;font-weight:600;letter-spacing:.02em}
+.flag{color:#1565c0;font-weight:600}
+code{font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace;font-size:.88em;background:#f0ede8;color:#8b4513;padding:.05rem .3rem;border-radius:3px}
+pre{background:#fffdf0;border-left:3px solid #e6a817;padding:.8rem 1rem;overflow-x:auto;font-family:'IBM Plex Mono',ui-monospace,Consolas,monospace;font-size:.82rem;line-height:1.5;margin:.8rem 0}
+pre code{background:none;color:#222;padding:0;font-size:inherit}
+.kw{color:#b8860b;font-weight:700}.st{color:#2e7d32}.nu{color:#b85c00}.va{color:#6a1b9a;font-style:italic}.cm{color:#6a6a6a;font-style:italic}
+.src{font-size:.78rem;color:#6a6a6a;margin:.8rem 0 -.5rem;font-family:'IBM Plex Mono',monospace}
+.warn{background:#fff8e1;border-left:3px solid #e6a817;padding:.6rem 1rem;margin:1rem 0;border-radius:2px}
+.ok{background:#e8f5e9;border-left:3px solid #2e7d32;padding:.6rem 1rem;margin:1rem 0;border-radius:2px}
+table{border-collapse:collapse;width:100%;margin:.8rem 0;font-size:.93rem}
+thead th{background:#fff;color:#e6a817;text-align:left;border-bottom:2px solid #e6a817;padding:.4rem .5rem}
+td{border-bottom:1px solid #eee;padding:.4rem .5rem;vertical-align:top}
+.meta{color:#6a6a6a;font-size:.9rem}
+nav.phases{margin:1rem 0 1.5rem;font-size:.9rem}
+nav.phases a{color:#1565c0;margin-right:.9rem;text-decoration:none}
+nav.phases a.cur{font-weight:700;color:#222}
+@media print{body{font-size:11pt}pre{white-space:pre-wrap;word-break:break-word;break-inside:avoid}table,.warn,.ok,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}nav.phases{display:none}}
+</style></head><body><main>
+<nav class="phases"><a href="F0-infrastruttura.html">F0 Infrastruttura</a><a href="F1-accesso.html">F1 Accesso e sicurezza</a><a href="F2-importazione.html">F2 Importazione contenuti</a><a href="F3-tutor.html">F3 Tutor e modello</a><a href="F4-voce.html">F4 Voce</a><a href="F5-lezioni.html">F5 Lezioni e riepilogo</a><a href="F6-ricerca-e-anthropic.html">F6 Ricerca e Anthropic</a><a href="F7-lettura.html">F7 Comprensione di un testo</a><a href="F8-immagini.html">F8 Foto e screenshot</a><a href="F9-demo-pages.html" class=cur>F9 Demo su GitHub Pages</a></nav>
+<span class="label">F9</span>
+<h1>Demo statica su GitHub Pages</h1>
+<p class="meta">Interfaccia con API simulata nel browser · build separata · stato: completa, provata in locale</p>
+<div class="ok"><strong>Sintesi.</strong> <code>npm run build:demo</code> produce una versione statica dell'interfaccia in cui l'API è sostituita da una simulazione che gira nel browser. Si pubblica su GitHub Pages con il workflow incluso. Serve a mostrare come funziona l'app a chi non può installarla; non mostra la qualità delle correzioni di un modello vero.</div>
+
+<h2>1. Cosa fa la demo, e cosa no</h2>
+<table><thead><tr><th>Funziona</th><th>Non c'è</th></tr></thead><tbody>
+<tr><td>Le tre modalità (interrogazione su domande d'esempio, conversazione libera, comprensione di un testo)</td><td>Un modello vero: tutor e correzioni usano poche regole fisse (le stesse della modalità dimostrativa del backend, ad esempio «I am agree»)</td></tr>
+<tr><td>Voce del browser (riconoscimento e sintesi) in Chrome o Edge, comandi vocali, suggerimenti</td><td>Lettura reale delle immagini: restituiscono sempre lo stesso testo di esempio</td></tr>
+<tr><td>Riepilogo in markdown e download, pagina Lezioni con ricerca per data, contesto e parola chiave</td><td>Importazione del materiale del corso, utenti, password, tetto di consumo (messaggio «Non disponibile nella demo»)</td></tr>
+<tr><td>Le lezioni restano nel <code>localStorage</code> del browser, anche dopo il ricarico</td><td>Dati condivisi tra dispositivi o utenti: ogni browser ha le sue lezioni</td></tr>
+</tbody></table>
+
+<h2>2. Come è fatta</h2>
+<ul>
+<li>Le pagine importano sempre <code>api.js</code>. Con <code>--mode demo</code> un piccolo plugin di Vite (<code>vite.config.js</code>) fa risolvere quell'import su <code>src/demo/mockApi.js</code>: il codice delle schermate è identico, cambia solo da dove arrivano i dati. La build normale non contiene la simulazione (verificato: nessuna traccia nei file generati).</li>
+<li><code>base: './'</code> perché il sito vive in una sottocartella di <code>github.io</code>; il router è <code>HashRouter</code> (indirizzi con <code>#</code>) perché un sito statico darebbe 404 ricaricando <code>/lessons</code>.</li>
+<li>Un avviso giallo in cima a ogni pagina dice che è una demo; la pagina di accesso accetta qualsiasi utente e password (non c'è nulla da proteggere: nessun server).</li>
+<li>Nessuna chiave, nessun segreto, nessuna richiesta di rete verso <code>/api</code>: lo smoke test del browser lo controlla.</li>
+</ul>
+<div class="src">frontend/vite.config.js</div>
+<pre><code><span class="kw">function</span> demoApi() {
+  <span class="kw">return</span> {
+    name: <span class="st">'teach-english-demo-api'</span>, enforce: <span class="st">'pre'</span>,
+    resolveId(source, importer) {
+      <span class="kw">if</span> (importer &amp;&amp; !importer.includes(<span class="st">'node_modules'</span>) &amp;&amp; <span class="st">/(^|\/)api\.js$/</span>.test(source)) {
+        <span class="kw">return</span> path.resolve(here, <span class="st">'src/demo/mockApi.js'</span>);
+      }
+      <span class="kw">return null</span>;
+    },
+  };
+}</code></pre>
+
+<h2>3. Pubblicazione</h2>
+<ol>
+<li>Metti il codice sul repository GitHub (azione tua: io non ho pubblicato nulla).</li>
+<li>Nel repository: <strong>Settings › Pages › Build and deployment › Source: GitHub Actions</strong>.</li>
+<li>Il workflow <code>.github/workflows/pages.yml</code> parte a ogni push su <code>main</code> che tocca <code>frontend/</code> (o a mano da «Run workflow»): installa, esegue i test, costruisce la demo e la pubblica.</li>
+<li>L'indirizzo è di norma <code>https://&lt;utente&gt;.github.io/&lt;nome-repository&gt;/</code>.</li>
+</ol>
+<div class="warn"><strong>Non verificato.</strong> Il workflow non è stato eseguito su GitHub (non ho accesso al repository): le versioni delle azioni (<code>checkout@v4</code>, <code>setup-node@v4</code>, <code>configure-pages@v5</code>, <code>upload-pages-artifact@v3</code>, <code>deploy-pages@v4</code>) sono quelle che conosco, controllale nella scheda Actions al primo avvio. Il build della demo e la prova nel browser, invece, sono stati fatti in locale servendo la cartella in una sottocartella come fa github.io.</div>
+<div class="warn"><strong>Repository pubblico e «diritti riservati».</strong> Pubblicare la demo rende pubblico il codice dell'interfaccia (già visibile nel repository). Nessuna licenza è concessa. La demo non contiene il materiale del corso GOL né dati personali: le domande d'esempio sono dodici frasi scritte per la demo.</div>
+
+<h2>4. Prove eseguite</h2>
+<table><thead><tr><th>Prova</th><th>Esito</th></tr></thead><tbody>
+<tr><td>Frontend (vitest): simulazione completa (interrogazione, lettura, giudizio, riepilogo, ricerca con tutti i filtri, date rovesciate, eliminazione, traduzione, profilo)</td><td>superata</td></tr>
+<tr><td>Browser reale su una cartella servita in sottocartella: apertura senza login, banner, correzione, riepilogo, ricarico su un indirizzo interno, lettura con testo e con immagine, ricerca, persistenza dopo il ricarico, uscita e rientro</td><td>superata (15 controlli, nessun errore del browser, nessuna richiesta a <code>/api</code>)</td></tr>
+<tr><td>Esecuzione del workflow su GitHub; resa su telefono; Safari e Firefox</td><td class="flag">non verificate da me</td></tr>
+</tbody></table>
+</main></body></html>

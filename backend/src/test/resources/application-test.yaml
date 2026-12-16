@@ -1,0 +1,20 @@
+spring:
+  config:
+    import: ""
+  datasource:
+    url: jdbc:h2:mem:teach;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+  ai:
+    openai:
+      api-key: not-configured
+
+app:
+  admin:
+    username: admin
+    password: password-di-prova-1
+  ai:
+    sync-analysis: true
+  security:
+    max-failed-logins: 3
+    lockout-minutes: 10

@@ -1,0 +1,16 @@
+body { font-feature-settings: "cv11", "ss01"; }
+.md-view { line-height: 1.55; }
+.md-view table { width: 100%; border-collapse: collapse; margin: .75rem 0; }
+.md-view th, .md-view td { border: 1px solid var(--tblr-border-color); padding: .35rem .6rem; text-align: left; vertical-align: top; }
+.md-view blockquote { border-left: 3px solid var(--tblr-border-color); margin: .5rem 0; padding-left: .75rem; color: var(--tblr-secondary); }
+.bubble { max-width: 46rem; padding: .65rem .9rem; border-radius: .6rem; margin-bottom: .6rem; white-space: pre-wrap; }
+.bubble.tutor { background: var(--tblr-bg-surface-secondary); }
+.bubble.me { background: #e7f1ff; margin-left: auto; }
+.status-dot { width: .65rem; height: .65rem; border-radius: 50%; display: inline-block; margin-right: .4rem; }
+.countdown { height: 4px; background: var(--tblr-border-color); border-radius: 2px; overflow: hidden; }
+.countdown > div { height: 100%; background: var(--tblr-primary); transition: width .25s linear; }
+.correction { border-left: 3px solid var(--tblr-warning); padding-left: .6rem; margin: .35rem 0; }
+.correction.major { border-left-color: var(--tblr-danger); }
+
+/* testo della lezione di lettura: resta leggibile anche se lungo */
+.source-text { max-height: 24rem; overflow-y: auto; white-space: pre-wrap; line-height: 1.55; }

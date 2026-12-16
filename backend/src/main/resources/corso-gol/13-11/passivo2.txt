@@ -1,0 +1,79 @@
+1. They clean the office every morning.
+1. The office is cleaned every morning.
+L’ufficio è pulito ogni mattina.
+
+2. Someone delivered the package yesterday.
+2. The package was delivered yesterday.  
+Il pacco è stato consegnato ieri.
+
+3. They will paint the room next week.
+3. The room will be painted next week.  
+La stanza sarà dipinta la prossima settimana.
+
+4. The company is launching a new product tomorrow.
+4. A new product is being launched tomorrow.  
+Un nuovo prodotto sta per essere lanciato domani.
+
+5. You must wear a helmet in this area.
+5. A helmet must be worn in this area.  
+Un casco deve essere indossato in quest’area.
+
+6. They are checking the machines right now.
+6. The machines are being checked right now.  
+Le macchine stanno venendo controllate in questo momento.
+
+7. Someone stole her phone last night.
+7. Her phone was stolen last night.  
+Il suo telefono è stato rubato ieri notte.
+
+8. They will announce the results this afternoon.
+8. The results will be announced this afternoon.  
+I risultati saranno annunciati questo pomeriggio.
+
+9. You can recycle these bottles.
+9. These bottles can be recycled.  
+Queste bottiglie possono essere riciclate.
+
+10. They don’t fix the computers in August. (negative)
+10. The computers aren’t fixed in August.  
+I computer non sono riparati in agosto.
+
+11. The chef isn’t preparing the dinner right now. (negative)
+11. The dinner isn’t being prepared right now.  
+La cena non sta venendo preparata in questo momento.
+
+12. They should finish the report today.
+12. The report should be finished today.  
+Il rapporto dovrebbe essere finito oggi.
+
+13. Someone washed the car earlier.
+13. The car was washed earlier.  
+L’auto è stata lavata prima.
+
+14. They aren’t going to repair the bridge this year. (negative)
+14. The bridge isn’t going to be repaired this year.  
+Il ponte non sarà riparato quest’anno.
+
+15. You must not send the documents late. (negative)
+15. The documents must not be sent late.  
+I documenti non devono essere inviati in ritardo.
+
+16. They opened the shop early this morning.
+16. The shop was opened early this morning.  
+Il negozio è stato aperto presto stamattina.
+
+17. Someone will read the letter.
+17. The letter will be read.  
+La lettera sarà letta.
+
+18. They aren’t delivering any orders this afternoon. (negative)
+18. No orders are being delivered this afternoon.  
+Nessun ordine sta venendo consegnato questo pomeriggio.
+
+19. You can’t park your car here. (negative)
+19. Your car can’t be parked here.  
+La tua auto non può essere parcheggiata qui.
+
+20. They produce this model every two years.
+20. This model is produced every two years.  
+Questo modello è prodotto ogni due anni.

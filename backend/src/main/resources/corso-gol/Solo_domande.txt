@@ -1,0 +1,64 @@
+CASA
+
+1. Where do you live?  
+2. What is your favorite room in your house?  
+3. Do you have a garden?  
+4. Is your house big or small?  
+5. Who do you live with?  
+6. Do you prefer to live in a house or an apartment?  
+7. What color are the walls in your bedroom?  
+8. Do you have your own room?  
+9. How many bathrooms are there in your house?  
+10. Do you often invite friends to your home?  
+
+SPORT
+
+11. What sports do you play?  
+12. Do you watch sports on TV?  
+13. Who is your favorite athlete?  
+14. How often do you exercise?  
+15. Do you prefer team sports or individual sports?  
+16. Do you go to the gym?  
+17. Is sport important for you?  
+18. Have you ever won a medal?  
+19. Do your friends play sports?  
+20. What sport do you find difficult?  
+
+VIAGGI
+
+21. Do you like travelling?  
+22. Where did you go last summer?  
+23. Do you prefer travelling by plane or by train?  
+24. Have you ever been abroad?  
+25. What country would you like to visit?  
+26. Do you pack your suitcase quickly or slowly?  
+27. Do you prefer the sea or the mountains?  
+28. Where would you like to travel next?  
+29. Do you use maps when you travel?  
+30. Have you ever travelled alone?  
+
+FAMIGLIA
+
+31. How many people are in your family?  
+32. Do you have brothers or sisters?  
+33. What does your mother do?  
+34. Do you spend a lot of time with your family?  
+35. Who is the oldest person in your family?  
+36. Do you have a big family?  
+37. What do you like to do with your family?  
+38. Is your family very united?  
+39. Do you have any pets?  
+40. Who cooks in your family?  
+
+ROUTINE
+
+41. What time do you get up in the morning?  
+42. Do you have breakfast every day?  
+43. What do you usually eat for lunch?  
+44. How do you go to school or work?  
+45. What do you do after school?  
+46. Do you watch TV in the evening?  
+47. What time do you go to bed?  
+48. Do you use your phone a lot?  
+49. Do you tidy your room every day?  
+50. What do you do to relax?

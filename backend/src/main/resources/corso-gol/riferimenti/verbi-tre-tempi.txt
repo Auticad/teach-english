@@ -1,0 +1,101 @@
+ Verbi Inglesi con i Tre Tempi Verbali e la Traduzione
+
+Verbo inglese (Base)   Past Simple   Past Participle     Traduzione in italiano
+
+       to add            added           added                 aggiungere
+      to agree           agreed          agreed        accordarsi, essere d'accordo
+      to allow           allowed        allowed                permettere
+     to appear          appeared       appeared                 apparire
+       to ask            asked           asked                  chiedere
+       to be            was/were          been                   essere
+     to become           became         become                  diventare
+      to begin           began           begun             iniziare, cominciare
+     to believe         believed        believed                 credere
+      to bring           brought        brought                  portare
+      to build            built           built                 costruire
+       to buy            bought          bought                 comprare
+       to call           called          called                 chiamare
+      to cause           caused         caused                   causare
+     to change          changed         changed                 cambiare
+      to come             came           come                     venire
+     to continue        continued      continued               continuare
+      to create          created        created                  creare
+       to cut              cut             cut                   tagliare
+     to decide           decided        decided                 decidere
+     to describe        described      described               descrivere
+     to develop         developed      developed               sviluppare
+       to do               did            done                     fare
+      to draw             drew           drawn                  disegnare
+     to expect          expected        expected                aspettarsi
+       to fall             fell          fallen                  cadere
+       to feel             felt            felt                  sentire
+       to find            found          found                   trovare
+      to follow         followed        followed                 seguire
+       to get              got         got/gotten               ottenere
+       to give            gave           given                    dare
+       to go              went            gone                   andare
+      to grow             grew           grown                  crescere
+     to happen          happened       happened                 accadere
+ to have           had              had               avere
+ to hear          heard            heard          sentire, udire
+  to help        helped           helped             aiutare
+  to hold         held             held         tenere, sostenere
+to include      included         included           includere
+to involve      involved         involved          coinvolgere
+ to keep          kept             kept         mantenere, tenere
+ to know          knew            known         conoscere, sapere
+  to lead          led              led         condurre, guidare
+ to learn     learnt/learned   learnt/learned       imparare
+ to leave          left             left         lasciare, partire
+  to like         liked            liked             piacere
+  to live         lived            lived              vivere
+  to look        looked           looked            guardare
+  to lose          lost             lost             perdere
+  to love         loved            loved             amare
+ to make          made             made            fare, creare
+ to mean         meant            meant            significare
+ to meet           met              met            incontrare
+ to move         moved            moved         muovere, spostare
+ to need         needed           needed          aver bisogno
+ to offer        offered          offered             offrire
+ to open         opened           opened              aprire
+  to pay          paid             paid              pagare
+to perceive     perceived        perceived          percepire
+  to play        played           played             giocare
+to provide      provided         provided            fornire
+  to put           put              put              mettere
+ to read          read             read              leggere
+to receive      received         received            ricevere
+to require      required         required           richiedere
+  to run           ran              run              correre
+  to say          said             said                dire
+  to see          saw              seen              vedere
+ to seem        seemed           seemed             sembrare
+  to sell         sold             sold              vendere
+ to send          sent             sent              inviare
+ to serve        served           served             servire
+   to set          set          set       impostare, fissare
+  to show        showed        shown           mostrare
+    to sit         sat          sat             sedersi
+  to speak        spoke       spoken            parlare
+  to spend        spent        spent           spendere
+  to stand        stood        stood         stare in piedi
+   to start      started      started     iniziare, cominciare
+   to stay        stayed       stayed            stare
+   to stop       stopped      stopped          fermarsi
+ to suggest     suggested    suggested         suggerire
+   to take         took        taken           prendere
+    to tell        told         told       raccontare, dire
+   to think      thought      thought          pensare
+    to try         tried        tried      provare, cercare
+   to turn        turned       turned       girare, voltare
+to understand   understood   understood         capire
+   to use         used         used              usare
+   to wait        waited       waited          aspettare
+   to walk       walked       walked          camminare
+   to want       wanted       wanted            volere
+  to watch       watched      watched          guardare
+   to win          won          won             vincere
+   to work       worked       worked           lavorare
+   to write       wrote        written         scrivere
+
