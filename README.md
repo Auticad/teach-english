@@ -4,7 +4,7 @@ Tutor di inglese a due vie: l'app pone le domande a voce, ascolta la risposta, l
 
 Uso previsto: un solo utente sul PC (Chrome o Edge, con le cuffie), con la possibilità di aggiungere altri utenti.
 
-**Diritti riservati.** Nessuna licenza è concessa: il codice è visibile ma non è consentito riusarlo o ridistribuirlo senza permesso dell'autore.
+**Licenza:** MIT, vedi [LICENSE](LICENSE).
 
 ## Stato
 
