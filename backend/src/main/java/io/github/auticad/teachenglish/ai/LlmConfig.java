@@ -38,7 +38,7 @@ public class LlmConfig {
                 model = openaiModel;
             }
             case "anthropic" -> {
-                keyName = "ANTHROPIC_API_KEY";
+                keyName = "APP_ANTHROPIC_API_KEY";
                 key = anthropicKey;
                 model = anthropicModel;
             }

@@ -35,7 +35,7 @@ Poi apri <http://localhost:8088>.
 
 - Se `ADMIN_PASSWORD` è vuota, la password dell'amministratore viene generata e scritta nel log del backend al primo avvio:
   `docker compose logs backend | findstr /i password` (Windows) oppure `grep -i password` (Linux/macOS). Cambiala subito da Impostazioni.
-- Senza la chiave del fornitore scelto (`OPENAI_API_KEY`, oppure `ANTHROPIC_API_KEY` con `AI_PROVIDER=anthropic`) l'app funziona in **modalità dimostrativa**: il tutor risponde con regole fisse e riconosce solo alcuni errori tipici. Serve a provare l'interfaccia, non a studiare.
+- Senza la chiave del fornitore scelto (`OPENAI_API_KEY`, oppure `APP_ANTHROPIC_API_KEY` con `AI_PROVIDER=anthropic`) l'app funziona in **modalità dimostrativa**: il tutor risponde con regole fisse e riconosce solo alcuni errori tipici. Serve a provare l'interfaccia, non a studiare.
 - Le porte sono legate a `127.0.0.1`: l'app non è raggiungibile da altre macchine.
 
 ### Primo utilizzo
@@ -100,7 +100,7 @@ Nella stessa schermata si può scegliere una foto di una pagina di libro o giorn
 
 ## Fornitore del modello
 
-`AI_PROVIDER=openai` (predefinito) oppure `AI_PROVIDER=anthropic` nel file `.env`. Serve solo la chiave del fornitore scelto (`OPENAI_API_KEY` o `ANTHROPIC_API_KEY`) e il modello relativo (`AI_OPENAI_MODEL`, `AI_ANTHROPIC_MODEL`). Cambiando modello aggiorna anche i prezzi `AI_PRICE_*`, usati per la stima del costo. Dopo ogni modifica del `.env`: `docker compose up -d --force-recreate`.
+`AI_PROVIDER=openai` (predefinito) oppure `AI_PROVIDER=anthropic` nel file `.env`. Serve solo la chiave del fornitore scelto, meglio nelle variabili d'ambiente del computer (`OPENAI_API_KEY` o `APP_ANTHROPIC_API_KEY`) e il modello relativo (`AI_OPENAI_MODEL`, `AI_ANTHROPIC_MODEL`). Cambiando modello aggiorna anche i prezzi `AI_PRICE_*`, usati per la stima del costo. Dopo ogni modifica del `.env`: `docker compose up -d --force-recreate`.
 
 ## Tetto di consumo
 

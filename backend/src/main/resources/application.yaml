@@ -13,7 +13,7 @@ spring:
     model:
       chat: ${AI_PROVIDER:openai}       # fornitore del modello: openai oppure anthropic (una sola chiave serve davvero)
     anthropic:
-      api-key: ${ANTHROPIC_API_KEY:not-configured}
+      api-key: ${APP_ANTHROPIC_API_KEY:not-configured}
       base-url: ${ANTHROPIC_BASE_URL:https://api.anthropic.com}
       chat:
         options:

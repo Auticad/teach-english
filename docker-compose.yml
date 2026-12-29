@@ -29,7 +29,7 @@ services:
       DB_USER: teachenglish
       DB_PASSWORD: ${DB_PASSWORD:?Imposta DB_PASSWORD nel file .env}
       AI_PROVIDER: ${AI_PROVIDER:-openai}
-      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-not-configured}
+      APP_ANTHROPIC_API_KEY: ${APP_ANTHROPIC_API_KEY:-not-configured}
       AI_ANTHROPIC_MODEL: ${AI_ANTHROPIC_MODEL:-claude-haiku-5-5}
       OPENAI_API_KEY: ${OPENAI_API_KEY:-not-configured}
       OPENAI_BASE_URL: ${OPENAI_BASE_URL:-https://api.openai.com/v1}
